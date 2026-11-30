@@ -1702,6 +1702,30 @@
 "img": null
 },
 {
+"type": "Candidate",
+"title": "Quran-verse engraved brass bowl 5.5 in (Surah Yaseen / Rahman / Ayat al-Kursi) for Zamzam water & dates - Moradabad",
+"url": "https://www.noon.com/uae-en/best-sellers/decorative-bowls/",
+"countries": [
+"UAE",
+"Saudi Arabia"
+],
+"source": "Marketplace",
+"status": "New",
+"price": 86.0,
+"price_label": "AED AED 86 (Noon UAE, seller S Choice, 29 Nov-26); KSA SAR 80 (Haraj, Oct-26)",
+"weight": 69.0,
+"signals": 2.0,
+"trend": "Seasonal",
+"note": "UAE: Surah Rahman bowl #4 and Surah Yaseen bowl #5 in Noon UAE Best Sellers - Decorative Bowls (Noon UAE, observed 29 Nov-26; Noon shows no rating count, 'not enough ratings'). Context only (older than 30 days): KSA Haraj listing (Al Jumum, Makkah region), Surah Yaseen brass bowl SAR 80 incl. shipping (Haraj, ~22 Oct-26)",
+"date": "30/11/2026",
+"india_cost": null,
+"landed": null,
+"margin": null,
+"id": "c72",
+"img": null,
+"img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
+},
+{
 "type": "Amazon",
 "title": "NutriCook Rapid Egg Cooker (7 eggs)",
 "url": "https://www.amazon.ae/dp/B07RCG9YQC",
@@ -1717,7 +1741,7 @@
 "movement": "",
 "note": "Electric: gate fail",
 "date": "03/10/2026",
-"id": "a72",
+"id": "a73",
 "img": "91b4d03f394782aa.jpg"
 },
 {
@@ -1736,7 +1760,7 @@
 "movement": "",
 "note": "Humidity; chemical desiccant",
 "date": "03/10/2026",
-"id": "a73",
+"id": "a74",
 "img": "4698c8eb21cae219.jpg"
 },
 {
@@ -1755,7 +1779,7 @@
 "movement": "",
 "note": "Battery; below AED 69 alone",
 "date": "03/10/2026",
-"id": "a74",
+"id": "a75",
 "img": "054f908a21584a36.jpg"
 },
 {
@@ -1774,8 +1798,9 @@
 "movement": "",
 "note": "Light; below AED 69 alone",
 "date": "03/10/2026",
-"id": "a75",
-"img": "666593525cbd3e9a.jpg"
+"id": "a76",
+"img": null,
+"img_error": "Amazon captcha"
 },
 {
 "type": "Amazon",
@@ -1793,7 +1818,7 @@
 "movement": "",
 "note": "Light, India-sourceable; candidate",
 "date": "03/10/2026",
-"id": "a76",
+"id": "a77",
 "img": "c9bb434eebbf9268.jpg"
 },
 {
@@ -1812,7 +1837,7 @@
 "movement": "",
 "note": "India leather fit",
 "date": "03/10/2026",
-"id": "a77",
+"id": "a78",
 "img": "11cbe33d83bca7de.jpg"
 },
 {
@@ -1831,7 +1856,7 @@
 "movement": "",
 "note": "New entrant in top 20",
 "date": "03/10/2026",
-"id": "a78",
+"id": "a79",
 "img": "08d73810685aa14f.jpg"
 },
 {
@@ -1850,7 +1875,7 @@
 "movement": "",
 "note": "India textile fit",
 "date": "03/10/2026",
-"id": "a79",
+"id": "a80",
 "img": "7d88c65d492b555d.jpg"
 },
 {
@@ -1869,7 +1894,7 @@
 "movement": "",
 "note": "Liquid: gate fail",
 "date": "03/10/2026",
-"id": "a80",
+"id": "a81",
 "img": "dc3725bb60e87be3.jpg"
 },
 {
@@ -1888,7 +1913,7 @@
 "movement": "",
 "note": "K-beauty dominates top 10; liquid",
 "date": "03/10/2026",
-"id": "a81",
+"id": "a82",
 "img": "79a3d65cc2e494a7.jpg"
 },
 {
@@ -1907,7 +1932,7 @@
 "movement": "",
 "note": "Bulky",
 "date": "03/10/2026",
-"id": "a82",
+"id": "a83",
 "img": "0d153c5d39817315.jpg"
 },
 {
@@ -1926,7 +1951,7 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a83",
+"id": "a84",
 "img": "b3de60f755b12f1e.jpg"
 },
 {
@@ -1945,7 +1970,7 @@
 "movement": "",
 "note": "Matches UAE car-ornament ad signal",
 "date": "03/10/2026",
-"id": "a84",
+"id": "a85",
 "img": "33d2b1fa88410ca7.jpg"
 },
 {
@@ -1964,7 +1989,7 @@
 "movement": "",
 "note": "Gulf heat; candidate",
 "date": "03/10/2026",
-"id": "a85",
+"id": "a86",
 "img": "84cd6937020caf18.jpg"
 },
 {
@@ -1983,7 +2008,7 @@
 "movement": "",
 "note": "India textile fit; heavy",
 "date": "03/10/2026",
-"id": "a86",
+"id": "a87",
 "img": "e2fb5ef90c136e91.jpg"
 },
 {
@@ -2002,7 +2027,7 @@
 "movement": "",
 "note": "Indian-made brand",
 "date": "03/10/2026",
-"id": "a87",
+"id": "a88",
 "img": "0731d0c0d89bb63d.jpg"
 },
 {
@@ -2021,7 +2046,7 @@
 "movement": "",
 "note": "Very demo-able; candidate",
 "date": "03/10/2026",
-"id": "a88",
+"id": "a89",
 "img": "a423e5d859771471.jpg"
 },
 {
@@ -2040,7 +2065,7 @@
 "movement": "",
 "note": "Heavy multipack",
 "date": "03/10/2026",
-"id": "a89",
+"id": "a90",
 "img": "591afd8bbf26d48e.jpg"
 },
 {
@@ -2059,7 +2084,7 @@
 "movement": "",
 "note": "India textile fit",
 "date": "03/10/2026",
-"id": "a90",
+"id": "a91",
 "img": "a4080ab786fd54f7.jpg"
 },
 {
@@ -2078,8 +2103,11 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a91",
-"img": "a3330f3b32b18275.jpg"
+"id": "a92",
+"img": "1c69b0b4c1a73729.jpg",
+"img_error": "Amazon captcha",
+"ref": true,
+"ref_url": "https://www.amazon.ae/dp/B0DQ1TZ45D"
 },
 {
 "type": "Amazon",
@@ -2097,8 +2125,11 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a92",
-"img": "ea60f8c0350e5a72.jpg"
+"id": "a93",
+"img": "72bd72e76de15dc5.jpg",
+"img_error": "Amazon captcha",
+"ref": true,
+"ref_url": "https://www.amazon.ae/dp/B0H8YVHFG2"
 },
 {
 "type": "Amazon",
@@ -2116,7 +2147,7 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a93",
+"id": "a94",
 "img": "5bd36b73e54e8378.jpg"
 },
 {
@@ -2135,7 +2166,7 @@
 "movement": "",
 "note": "India textile fit",
 "date": "03/10/2026",
-"id": "a94",
+"id": "a95",
 "img": "4ac0a5933f30bad0.jpg"
 },
 {
@@ -2154,7 +2185,7 @@
 "movement": "",
 "note": "Indian brand (Godrej) top-selling in KSA",
 "date": "03/10/2026",
-"id": "a95",
+"id": "a96",
 "img": "67482e1960d0336e.jpg"
 },
 {
@@ -2173,7 +2204,7 @@
 "movement": "",
 "note": "Indian brand",
 "date": "03/10/2026",
-"id": "a96",
+"id": "a97",
 "img": "766b782b6aaea30c.jpg"
 },
 {
@@ -2192,8 +2223,11 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a97",
-"img": "e944604c95806c9f.jpg"
+"id": "a98",
+"img": "721f15881313d3b6.jpg",
+"img_error": "Amazon captcha",
+"ref": true,
+"ref_url": "https://www.amazon.ae/dp/B0DT46M6NQ"
 },
 {
 "type": "Amazon",
@@ -2211,7 +2245,7 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a98",
+"id": "a99",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2231,7 +2265,7 @@
 "movement": "",
 "note": "Matches KSA Fordeal chopper ad (490 days)",
 "date": "03/10/2026",
-"id": "a99",
+"id": "a100",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2251,7 +2285,7 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a100",
+"id": "a101",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2271,7 +2305,7 @@
 "movement": "",
 "note": "Incense; India incense fit",
 "date": "03/10/2026",
-"id": "a101",
+"id": "a102",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2291,7 +2325,7 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a102",
+"id": "a103",
 "img": "d6cd720111ce7003.jpg",
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou",
 "ref": true,
@@ -2313,7 +2347,7 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a103",
+"id": "a104",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2333,7 +2367,7 @@
 "movement": "",
 "note": "Incense; India incense fit",
 "date": "03/10/2026",
-"id": "a104",
+"id": "a105",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2353,7 +2387,7 @@
 "movement": "",
 "note": "Electric",
 "date": "03/10/2026",
-"id": "a105",
+"id": "a106",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2373,7 +2407,7 @@
 "movement": "",
 "note": "",
 "date": "03/10/2026",
-"id": "a106",
+"id": "a107",
 "img": null,
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou"
 },
@@ -2393,7 +2427,7 @@
 "movement": "",
 "note": "Indian brand (Milton)",
 "date": "03/10/2026",
-"id": "a107",
+"id": "a108",
 "img": "e57fe8deb27be5c8.jpg",
 "img_error": "HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeou",
 "ref": true,
@@ -2415,7 +2449,7 @@
 "movement": "Avg interest 23 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a108",
+"id": "a109",
 "img": null
 },
 {
@@ -2434,7 +2468,7 @@
 "movement": "Avg interest 15 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a109",
+"id": "a110",
 "img": null
 },
 {
@@ -2453,7 +2487,7 @@
 "movement": "Avg interest 2 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a110",
+"id": "a111",
 "img": null
 },
 {
@@ -2472,7 +2506,7 @@
 "movement": "Avg interest 2 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a111",
+"id": "a112",
 "img": null
 },
 {
@@ -2491,7 +2525,7 @@
 "movement": "Avg interest 0 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a112",
+"id": "a113",
 "img": "7ba3fd38d6e45323.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CTFFKDKJ"
@@ -2512,7 +2546,7 @@
 "movement": "Avg interest 67 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a113",
+"id": "a114",
 "img": null
 },
 {
@@ -2531,7 +2565,7 @@
 "movement": "Avg interest 2 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a114",
+"id": "a115",
 "img": null
 },
 {
@@ -2550,7 +2584,7 @@
 "movement": "Avg interest 1 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a115",
+"id": "a116",
 "img": null
 },
 {
@@ -2569,7 +2603,7 @@
 "movement": "Avg interest 0 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a116",
+"id": "a117",
 "img": null
 },
 {
@@ -2588,7 +2622,7 @@
 "movement": "Avg interest 0 of 100 vs the other 4 terms",
 "note": "Relative score, not volume",
 "date": "03/10/2026",
-"id": "a117",
+"id": "a118",
 "img": "7dc348a5db5849e8.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0FLJWNZXP"
@@ -2609,7 +2643,7 @@
 "movement": "+700% MoM, +2,500% YoY",
 "note": "Pinterest has no GCC region",
 "date": "03/10/2026",
-"id": "a118",
+"id": "a119",
 "img": null
 },
 {
@@ -2628,7 +2662,7 @@
 "movement": "+600% MoM, +10,000% YoY",
 "note": "Pinterest has no GCC region",
 "date": "03/10/2026",
-"id": "a119",
+"id": "a120",
 "img": null
 },
 {
@@ -2647,7 +2681,7 @@
 "movement": "+1,500% MoM, +80% YoY",
 "note": "Pinterest has no GCC region",
 "date": "03/10/2026",
-"id": "a120",
+"id": "a121",
 "img": null
 },
 {
@@ -2666,7 +2700,7 @@
 "movement": "+600% MoM, -70% YoY",
 "note": "Pinterest has no GCC region",
 "date": "03/10/2026",
-"id": "a121",
+"id": "a122",
 "img": null
 },
 {
@@ -2685,7 +2719,7 @@
 "movement": "+400% MoM, -60% YoY",
 "note": "Pinterest has no GCC region",
 "date": "03/10/2026",
-"id": "a122",
+"id": "a123",
 "img": "838938edb0809952.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0F2TDWSMH"
@@ -2706,7 +2740,7 @@
 "movement": "New in top 20",
 "note": "Seasonal: UAE National Day 2 Dec; India cotton fit",
 "date": "30/10/2026",
-"id": "a123",
+"id": "a124",
 "img": "fa28b667eaaba005.jpg"
 },
 {
@@ -2725,7 +2759,7 @@
 "movement": "New in top 20",
 "note": "Seasonal: National Day",
 "date": "30/10/2026",
-"id": "a124",
+"id": "a125",
 "img": "93ccbcdc3a18e1aa.jpg"
 },
 {
@@ -2744,7 +2778,7 @@
 "movement": "New in top 20",
 "note": "Light; India fit",
 "date": "30/10/2026",
-"id": "a125",
+"id": "a126",
 "img": "5a0439df5b8491e0.jpg"
 },
 {
@@ -2763,7 +2797,7 @@
 "movement": "New in top 20",
 "note": "Below AED 69 alone",
 "date": "30/10/2026",
-"id": "a126",
+"id": "a127",
 "img": "899522baf19bf152.jpg"
 },
 {
@@ -2782,7 +2816,7 @@
 "movement": "Down from #3 on 3 Oct",
 "note": "Cooling",
 "date": "30/10/2026",
-"id": "a127",
+"id": "a128",
 "img": "c9bb434eebbf9268.jpg"
 },
 {
@@ -2801,7 +2835,7 @@
 "movement": "Down from #1",
 "note": "",
 "date": "30/10/2026",
-"id": "a128",
+"id": "a129",
 "img": "666593525cbd3e9a.jpg"
 },
 {
@@ -2820,7 +2854,7 @@
 "movement": "Down from #5",
 "note": "Electric: gate fail",
 "date": "30/10/2026",
-"id": "a129",
+"id": "a130",
 "img": "91b4d03f394782aa.jpg"
 },
 {
@@ -2839,7 +2873,7 @@
 "movement": "Down from #7",
 "note": "Battery",
 "date": "30/10/2026",
-"id": "a130",
+"id": "a131",
 "img": "054f908a21584a36.jpg"
 },
 {
@@ -2858,7 +2892,7 @@
 "movement": "New in top 30",
 "note": "",
 "date": "30/10/2026",
-"id": "a131",
+"id": "a132",
 "img": "9bc5a0f3c8d5de77.jpg"
 },
 {
@@ -2877,7 +2911,7 @@
 "movement": "New in top 30",
 "note": "Car-freshener category holding",
 "date": "30/10/2026",
-"id": "a132",
+"id": "a133",
 "img": "8a3e0a8b95f5224b.jpg"
 },
 {
@@ -2896,7 +2930,7 @@
 "movement": "",
 "note": "Car-freshener category holding",
 "date": "30/10/2026",
-"id": "a133",
+"id": "a134",
 "img": "b6d9ea182ca875f3.jpg"
 },
 {
@@ -2915,7 +2949,7 @@
 "movement": "Was #20",
 "note": "",
 "date": "30/10/2026",
-"id": "a134",
+"id": "a135",
 "img": "b3de60f755b12f1e.jpg"
 },
 {
@@ -2934,7 +2968,7 @@
 "movement": "Up from #12 on 3 Oct",
 "note": "Indian brand; India cotton fit",
 "date": "30/10/2026",
-"id": "a135",
+"id": "a136",
 "img": "e3365bc8b0fb25a7.jpg"
 },
 {
@@ -2953,7 +2987,7 @@
 "movement": "New in top 20",
 "note": "Matches sunglasses candidate",
 "date": "30/10/2026",
-"id": "a136",
+"id": "a137",
 "img": "7dbc199a65fd0640.jpg"
 },
 {
@@ -2972,7 +3006,7 @@
 "movement": "Was #6",
 "note": "India textile fit",
 "date": "30/10/2026",
-"id": "a137",
+"id": "a138",
 "img": "16c48fa78fafa09d.jpg"
 },
 {
@@ -2991,7 +3025,7 @@
 "movement": "New in top 20",
 "note": "Indian brand",
 "date": "30/10/2026",
-"id": "a138",
+"id": "a139",
 "img": "721a7e1f2726fad0.jpg"
 },
 {
@@ -3010,7 +3044,7 @@
 "movement": "Was #14",
 "note": "",
 "date": "30/10/2026",
-"id": "a139",
+"id": "a140",
 "img": "5bd36b73e54e8378.jpg"
 },
 {
@@ -3029,7 +3063,7 @@
 "movement": "New in top 20",
 "note": "",
 "date": "30/10/2026",
-"id": "a140",
+"id": "a141",
 "img": "0b69f166efc4bd97.jpg"
 },
 {
@@ -3048,7 +3082,7 @@
 "movement": "New release",
 "note": "Brand item; reference for tumbler demand",
 "date": "31/10/2026",
-"id": "a141",
+"id": "a142",
 "img": "8d51ab4629d299ff.jpg"
 },
 {
@@ -3067,7 +3101,7 @@
 "movement": "New release",
 "note": "Ceramic: breakage risk",
 "date": "31/10/2026",
-"id": "a142",
+"id": "a143",
 "img": "961316fdebc08ec3.jpg"
 },
 {
@@ -3086,7 +3120,7 @@
 "movement": "New release",
 "note": "Battery: gate fail",
 "date": "31/10/2026",
-"id": "a143",
+"id": "a144",
 "img": "6ad28d7f5ec5b58a.jpg"
 },
 {
@@ -3105,7 +3139,7 @@
 "movement": "New release",
 "note": "Bulky",
 "date": "31/10/2026",
-"id": "a144",
+"id": "a145",
 "img": "99c4797311ee7ee9.jpg"
 },
 {
@@ -3124,7 +3158,7 @@
 "movement": "New release",
 "note": "Bulky",
 "date": "31/10/2026",
-"id": "a145",
+"id": "a146",
 "img": "f730adbdb68bd0e2.jpg"
 },
 {
@@ -3143,7 +3177,7 @@
 "movement": "New release",
 "note": "India textile fit (cotton bedding)",
 "date": "31/10/2026",
-"id": "a146",
+"id": "a147",
 "img": "9b060ea6e5b2737b.jpg"
 },
 {
@@ -3162,7 +3196,7 @@
 "movement": "New release",
 "note": "Below AED 69 alone",
 "date": "31/10/2026",
-"id": "a147",
+"id": "a148",
 "img": "dd45c59e70426c76.jpg"
 },
 {
@@ -3181,7 +3215,7 @@
 "movement": "New release",
 "note": "Indian festive decor; matches rangoli candidate",
 "date": "31/10/2026",
-"id": "a148",
+"id": "a149",
 "img": "9cd0521dfe5d4d13.jpg"
 },
 {
@@ -3200,7 +3234,7 @@
 "movement": "New release",
 "note": "Light; organiser category",
 "date": "31/10/2026",
-"id": "a149",
+"id": "a150",
 "img": "bd27cf69b3271860.jpg"
 },
 {
@@ -3219,7 +3253,7 @@
 "movement": "New release",
 "note": "Car accessories demand",
 "date": "31/10/2026",
-"id": "a150",
+"id": "a151",
 "img": "2b39512f559ecfc2.jpg"
 },
 {
@@ -3238,7 +3272,7 @@
 "movement": "New release",
 "note": "Light; bundle with other car items",
 "date": "31/10/2026",
-"id": "a151",
+"id": "a152",
 "img": "81c25bb1fd6b9d34.jpg"
 },
 {
@@ -3257,7 +3291,7 @@
 "movement": "New release",
 "note": "Car accessories",
 "date": "31/10/2026",
-"id": "a152",
+"id": "a153",
 "img": "f1143fc4d61acdb5.jpg"
 },
 {
@@ -3276,7 +3310,7 @@
 "movement": "New release",
 "note": "Light; India leather/PU fit",
 "date": "31/10/2026",
-"id": "a153",
+"id": "a154",
 "img": "aa96b75142fbbc4a.jpg"
 },
 {
@@ -3295,7 +3329,7 @@
 "movement": "New release",
 "note": "Indian brand on UAE new releases; liquid: gate fail for us",
 "date": "31/10/2026",
-"id": "a154",
+"id": "a155",
 "img": "5f9e7ca8c9bbdf61.jpg"
 },
 {
@@ -3314,7 +3348,7 @@
 "movement": "New release",
 "note": "Indian brand; liquid: gate fail",
 "date": "31/10/2026",
-"id": "a155",
+"id": "a156",
 "img": "74d6f0557946bee1.jpg"
 },
 {
@@ -3333,7 +3367,7 @@
 "movement": "New release",
 "note": "Light, no liquid; demonstrable",
 "date": "31/10/2026",
-"id": "a156",
+"id": "a157",
 "img": "cfa804fcac437416.jpg"
 },
 {
@@ -3352,7 +3386,7 @@
 "movement": "New release",
 "note": "Bundle only",
 "date": "31/10/2026",
-"id": "a157",
+"id": "a158",
 "img": "3afaab57446ee23e.jpg"
 },
 {
@@ -3371,7 +3405,7 @@
 "movement": "New release",
 "note": "Seasonal: National Day 2 Dec",
 "date": "31/10/2026",
-"id": "a158",
+"id": "a159",
 "img": "aa467c87063b5fe7.jpg"
 },
 {
@@ -3390,7 +3424,7 @@
 "movement": "New release",
 "note": "Seasonal: India garment fit",
 "date": "31/10/2026",
-"id": "a159",
+"id": "a160",
 "img": "d7d36e2d5f28c1e9.jpg"
 },
 {
@@ -3409,7 +3443,7 @@
 "movement": "New release",
 "note": "Seasonal",
 "date": "31/10/2026",
-"id": "a160",
+"id": "a161",
 "img": "eb9134ba81a61b74.jpg"
 },
 {
@@ -3428,7 +3462,7 @@
 "movement": "New release",
 "note": "Seasonal: confirms National Day tee candidate",
 "date": "31/10/2026",
-"id": "a161",
+"id": "a162",
 "img": "107cda4ab93851e0.jpg"
 },
 {
@@ -3447,7 +3481,7 @@
 "movement": "New release",
 "note": "Squishy craze also on YouTube",
 "date": "31/10/2026",
-"id": "a162",
+"id": "a163",
 "img": "94c74aa442b7e325.jpg"
 },
 {
@@ -3466,7 +3500,7 @@
 "movement": "New release",
 "note": "Electric: gate fail",
 "date": "31/10/2026",
-"id": "a163",
+"id": "a164",
 "img": "bd8cbbb47c34e8e5.jpg"
 },
 {
@@ -3485,7 +3519,7 @@
 "movement": "New release",
 "note": "Bakhoor category active",
 "date": "31/10/2026",
-"id": "a164",
+"id": "a165",
 "img": "76c78c34384097a8.jpg"
 },
 {
@@ -3504,7 +3538,7 @@
 "movement": "New release",
 "note": "Light; India textile fit",
 "date": "31/10/2026",
-"id": "a165",
+"id": "a166",
 "img": "da0ff405619ea5b6.jpg"
 },
 {
@@ -3523,7 +3557,7 @@
 "movement": "New release",
 "note": "Bulky",
 "date": "31/10/2026",
-"id": "a166",
+"id": "a167",
 "img": "d92a2fc72c16dade.jpg"
 },
 {
@@ -3542,7 +3576,7 @@
 "movement": "New release",
 "note": "Bulky",
 "date": "31/10/2026",
-"id": "a167",
+"id": "a168",
 "img": "f0ff8e648965755e.jpg"
 },
 {
@@ -3561,7 +3595,7 @@
 "movement": "New release",
 "note": "Bulky",
 "date": "31/10/2026",
-"id": "a168",
+"id": "a169",
 "img": "3ac2273b2bb0d87f.jpg"
 },
 {
@@ -3580,7 +3614,7 @@
 "movement": "New release",
 "note": "Light; national-pride gift",
 "date": "31/10/2026",
-"id": "a169",
+"id": "a170",
 "img": "b56dc0b9c7839457.jpg"
 },
 {
@@ -3599,7 +3633,7 @@
 "movement": "New release",
 "note": "Light; car accessories",
 "date": "31/10/2026",
-"id": "a170",
+"id": "a171",
 "img": "563634c2ec383b28.jpg"
 },
 {
@@ -3618,7 +3652,7 @@
 "movement": "New release",
 "note": "Car organiser",
 "date": "31/10/2026",
-"id": "a171",
+"id": "a172",
 "img": "ab7964942baf0ea5.jpg"
 },
 {
@@ -3637,7 +3671,7 @@
 "movement": "New release",
 "note": "Heavy-ish",
 "date": "31/10/2026",
-"id": "a172",
+"id": "a173",
 "img": "5039f1797f32f3cc.jpg"
 },
 {
@@ -3656,7 +3690,7 @@
 "movement": "New release",
 "note": "Perfume: liquid gate fail",
 "date": "31/10/2026",
-"id": "a173",
+"id": "a174",
 "img": "244ce0a343575c35.jpg"
 },
 {
@@ -3675,7 +3709,7 @@
 "movement": "New release",
 "note": "Perfume: liquid gate fail",
 "date": "31/10/2026",
-"id": "a174",
+"id": "a175",
 "img": "daf995d847e68177.jpg"
 },
 {
@@ -3694,7 +3728,7 @@
 "movement": "New release",
 "note": "Bundle only",
 "date": "31/10/2026",
-"id": "a175",
+"id": "a176",
 "img": "5162082911163aed.jpg"
 },
 {
@@ -3713,7 +3747,7 @@
 "movement": "New release",
 "note": "India leather fit",
 "date": "31/10/2026",
-"id": "a176",
+"id": "a177",
 "img": "e1d6b372308709f6.jpg"
 },
 {
@@ -3732,7 +3766,7 @@
 "movement": "New release",
 "note": "India cotton fit; socks keep showing",
 "date": "31/10/2026",
-"id": "a177",
+"id": "a178",
 "img": "28568b315cb76571.jpg"
 },
 {
@@ -3751,7 +3785,7 @@
 "movement": "New release",
 "note": "India cotton fit",
 "date": "31/10/2026",
-"id": "a178",
+"id": "a179",
 "img": "8e3930797159a598.jpg"
 },
 {
@@ -3770,7 +3804,7 @@
 "movement": "New release",
 "note": "Light; travel",
 "date": "31/10/2026",
-"id": "a179",
+"id": "a180",
 "img": "5bd88293696a0317.jpg"
 },
 {
@@ -3789,7 +3823,7 @@
 "movement": "New release",
 "note": "Activewear demand",
 "date": "31/10/2026",
-"id": "a180",
+"id": "a181",
 "img": "6bf450ac6ad326dd.jpg"
 },
 {
@@ -3808,7 +3842,7 @@
 "movement": "New release",
 "note": "Squishy craze #1 in KSA new toys",
 "date": "31/10/2026",
-"id": "a181",
+"id": "a182",
 "img": "0a048a407332fc00.jpg"
 },
 {
@@ -3827,7 +3861,7 @@
 "movement": "New release",
 "note": "Seasonal: winter beach season",
 "date": "31/10/2026",
-"id": "a182",
+"id": "a183",
 "img": "afa0c48a4ab69bec.jpg"
 },
 {
@@ -3844,7 +3878,7 @@
 "price_label": "",
 "note": "Gate pass: light, cheap",
 "date": "03/10/2026",
-"id": "m183",
+"id": "m184",
 "img": "1e84340492955b24.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0GSW8XB2T"
@@ -3863,7 +3897,7 @@
 "price_label": "",
 "note": "Likely glass liner + heavy: gate fail",
 "date": "03/10/2026",
-"id": "m184",
+"id": "m185",
 "img": "c36b1461c407ae74.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0DDJ8L2MS"
@@ -3882,7 +3916,7 @@
 "price_label": "",
 "note": "India cotton sourcing strength; gate pass",
 "date": "03/10/2026",
-"id": "m185",
+"id": "m186",
 "img": "b8d414b96dfc5e13.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0G8V53XVK"
@@ -3901,7 +3935,7 @@
 "price_label": "",
 "note": "Cream/medical claim: gate fail",
 "date": "03/10/2026",
-"id": "m186",
+"id": "m187",
 "img": "087ea19f24818098.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0GXN6Y8BS"
@@ -3920,7 +3954,7 @@
 "price_label": "",
 "note": "Same advertiser network also in Qatar",
 "date": "03/10/2026",
-"id": "m187",
+"id": "m188",
 "img": null
 },
 {
@@ -3937,7 +3971,7 @@
 "price_label": "",
 "note": "Food: gate fail",
 "date": "03/10/2026",
-"id": "m188",
+"id": "m189",
 "img": "93d40141abf8b236.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0FBLK8MXZ"
@@ -3956,7 +3990,7 @@
 "price_label": "",
 "note": "Longest-running in scan; manual mini chopper is the India-sourceable version",
 "date": "03/10/2026",
-"id": "m189",
+"id": "m190",
 "img": "fa770ee720dfcdce.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0DN1V3PHF"
@@ -3975,7 +4009,7 @@
 "price_label": "",
 "note": "Too heavy: gate fail",
 "date": "03/10/2026",
-"id": "m190",
+"id": "m191",
 "img": "1a91e16364644803.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0GKPVHQ8C"
@@ -3994,7 +4028,7 @@
 "price_label": "",
 "note": "Battery: gate fail; heel-care demand signal",
 "date": "03/10/2026",
-"id": "m191",
+"id": "m192",
 "img": "ebaf10c656904c4d.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B092PL7GLM"
@@ -4013,7 +4047,7 @@
 "price_label": "",
 "note": "Gate pass: light, cheap, demo-able",
 "date": "03/10/2026",
-"id": "m192",
+"id": "m193",
 "img": "f18bfab5868dad8f.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0BDZPWY73"
@@ -4032,7 +4066,7 @@
 "price_label": "",
 "note": "Heavy appliance: gate fail",
 "date": "03/10/2026",
-"id": "m193",
+"id": "m194",
 "img": "6d8ab6c77345f78c.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B084Q5XN6P"
@@ -4051,7 +4085,7 @@
 "price_label": "",
 "note": "Seasonal; bulky",
 "date": "03/10/2026",
-"id": "m194",
+"id": "m195",
 "img": "f094bea2da89c9a3.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B000SN61UC"
@@ -4070,7 +4104,7 @@
 "price_label": "",
 "note": "Liquid: gate fail; 2 ad copies",
 "date": "03/10/2026",
-"id": "m195",
+"id": "m196",
 "img": "6e394b1a21d1ee2c.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B09S4N48DQ"
@@ -4089,7 +4123,7 @@
 "price_label": "",
 "note": "Same product run by 3 advertisers in KW; liquid: gate fail",
 "date": "03/10/2026",
-"id": "m196",
+"id": "m197",
 "img": "6e394b1a21d1ee2c.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B09S4N48DQ"
@@ -4108,7 +4142,7 @@
 "price_label": "",
 "note": "Same product, 3rd advertiser",
 "date": "03/10/2026",
-"id": "m197",
+"id": "m198",
 "img": "6e394b1a21d1ee2c.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B09S4N48DQ"
@@ -4127,7 +4161,7 @@
 "price_label": "",
 "note": "Same product, 2nd advertiser",
 "date": "03/10/2026",
-"id": "m198",
+"id": "m199",
 "img": "6e394b1a21d1ee2c.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B09S4N48DQ"
@@ -4146,7 +4180,7 @@
 "price_label": "",
 "note": "Ointment: gate fail; heel-pain demand",
 "date": "03/10/2026",
-"id": "m199",
+"id": "m200",
 "img": "fb22a89b082078c3.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0FLVP5G9Q"
@@ -4165,7 +4199,7 @@
 "price_label": "",
 "note": "2nd advertiser on heel pain",
 "date": "03/10/2026",
-"id": "m200",
+"id": "m201",
 "img": "f075a49333a73ca5.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0FQ9WBMTS"
@@ -4184,7 +4218,7 @@
 "price_label": "",
 "note": "Cream: gate fail",
 "date": "03/10/2026",
-"id": "m201",
+"id": "m202",
 "img": "9a6c3d6c86620450.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0GXMWDZM7"
@@ -4203,7 +4237,7 @@
 "price_label": "",
 "note": "Electronics/battery: gate fail",
 "date": "03/10/2026",
-"id": "m202",
+"id": "m203",
 "img": "d6c93d6ad5b919fb.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B07F1SLX32"
@@ -4222,7 +4256,7 @@
 "price_label": "",
 "note": "Found in UAE search, ad copy targets #Kuwait; running since 2021",
 "date": "03/10/2026",
-"id": "m203",
+"id": "m204",
 "img": "15406f12b4b5aa02.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B07JKG6W9P"
@@ -4241,7 +4275,7 @@
 "price_label": "",
 "note": "Gate pass; matches Kuwait sunglasses signal",
 "date": "03/10/2026",
-"id": "m204",
+"id": "m205",
 "img": "2815afedc304553e.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0C3H556R5"
@@ -4260,7 +4294,7 @@
 "price_label": "",
 "note": "Heavy: gate fail",
 "date": "03/10/2026",
-"id": "m205",
+"id": "m206",
 "img": "85fb30d7513a1253.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CSJXXZ8K"
@@ -4279,7 +4313,7 @@
 "price_label": "",
 "note": "Heavy: gate fail",
 "date": "03/10/2026",
-"id": "m206",
+"id": "m207",
 "img": "85fb30d7513a1253.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CSJXXZ8K"
@@ -4298,7 +4332,7 @@
 "price_label": "",
 "note": "Electronic, heavy-ish",
 "date": "03/10/2026",
-"id": "m207",
+"id": "m208",
 "img": "e830b49b103a888d.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0GQBM85DF"
@@ -4317,7 +4351,7 @@
 "price_label": "",
 "note": "Watch cell battery; check courier rules",
 "date": "03/10/2026",
-"id": "m208",
+"id": "m209",
 "img": "d39ff94761eb7585.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0D45GHRTW"
@@ -4336,7 +4370,7 @@
 "price_label": "",
 "note": "Chemical: gate fail",
 "date": "03/10/2026",
-"id": "m209",
+"id": "m210",
 "img": "323f1c0bc2114a2f.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0H9JDLK84"
@@ -4355,7 +4389,7 @@
 "price_label": "",
 "note": "Counterfeit-style: avoid",
 "date": "03/10/2026",
-"id": "m210",
+"id": "m211",
 "img": null
 },
 {
@@ -4372,7 +4406,7 @@
 "price_label": "29 OMR",
 "note": "Probably over 400 g",
 "date": "03/10/2026",
-"id": "m211",
+"id": "m212",
 "img": "0be2d150998b5cdb.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0BPY1N7XC"
@@ -4391,7 +4425,7 @@
 "price_label": "",
 "note": "Bulky: gate fail",
 "date": "03/10/2026",
-"id": "m212",
+"id": "m213",
 "img": "731d3ae3c1fc857f.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0D8FQDW2H"
@@ -4410,7 +4444,7 @@
 "price_label": "",
 "note": "Heavy: gate fail",
 "date": "03/10/2026",
-"id": "m213",
+"id": "m214",
 "img": "ccedff2bebb51509.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0G63SMWP8"
@@ -4429,7 +4463,7 @@
 "price_label": "",
 "note": "Liquid: gate fail; many copies",
 "date": "03/10/2026",
-"id": "m214",
+"id": "m215",
 "img": null
 },
 {
@@ -4446,7 +4480,7 @@
 "price_label": "",
 "note": "India textile fit; light; gate pass",
 "date": "30/10/2026",
-"id": "m215",
+"id": "m216",
 "img": "a6af3c63292f11e7.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0HC4761TK"
@@ -4465,7 +4499,7 @@
 "price_label": "",
 "note": "India cotton fit",
 "date": "30/10/2026",
-"id": "m216",
+"id": "m217",
 "img": "3abcd27dbb43ff9a.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CWCQWWZS"
@@ -4484,7 +4518,7 @@
 "price_label": "",
 "note": "Still running since 3 Oct scan (was 118 days)",
 "date": "30/10/2026",
-"id": "m217",
+"id": "m218",
 "img": null
 },
 {
@@ -4501,7 +4535,7 @@
 "price_label": "",
 "note": "Food: gate fail; still running",
 "date": "30/10/2026",
-"id": "m218",
+"id": "m219",
 "img": "93d40141abf8b236.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0FBLK8MXZ"
@@ -4520,7 +4554,7 @@
 "price_label": "",
 "note": "Liquid/cosmetic: gate fail",
 "date": "30/10/2026",
-"id": "m219",
+"id": "m220",
 "img": "c1dac029c026a8ac.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B082WZTJV5"
@@ -4539,7 +4573,7 @@
 "price_label": "",
 "note": "India Tiruppur fit",
 "date": "30/10/2026",
-"id": "m220",
+"id": "m221",
 "img": "1fbb543adc5d2c31.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B07FJMHKZG"
@@ -4558,7 +4592,7 @@
 "price_label": "AED 100",
 "note": "Price benchmark: AED 100 for 6; bundle model",
 "date": "30/10/2026",
-"id": "m221",
+"id": "m222",
 "img": "d32f204661e318d5.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B07VJBBG8Y"
@@ -4577,7 +4611,7 @@
 "price_label": "",
 "note": "India cotton fit",
 "date": "30/10/2026",
-"id": "m222",
+"id": "m223",
 "img": "9a8be6bb62a432b0.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B00W04OVJU"
@@ -4596,7 +4630,7 @@
 "price_label": "",
 "note": "Still running since 3 Oct (was 155 days); gate pass",
 "date": "30/10/2026",
-"id": "m223",
+"id": "m224",
 "img": "f18bfab5868dad8f.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0BDZPWY73"
@@ -4615,7 +4649,7 @@
 "price_label": "",
 "note": "2nd advertiser, same product",
 "date": "30/10/2026",
-"id": "m224",
+"id": "m225",
 "img": "f18bfab5868dad8f.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0BDZPWY73"
@@ -4634,7 +4668,7 @@
 "price_label": "",
 "note": "Light; avoid medical claims",
 "date": "30/10/2026",
-"id": "m225",
+"id": "m226",
 "img": "b2b7b0bf322c0ac8.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0HF7JKP7D"
@@ -4653,7 +4687,7 @@
 "price_label": "",
 "note": "Weight-loss claim: risky",
 "date": "30/10/2026",
-"id": "m226",
+"id": "m227",
 "img": "57a5f45e6f531eb2.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B017AGGBTU"
@@ -4672,7 +4706,7 @@
 "price_label": "",
 "note": "Likely over 400 g",
 "date": "30/10/2026",
-"id": "m227",
+"id": "m228",
 "img": "72d2ee3a4b8cdc97.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CG19TN1Y"
@@ -4691,7 +4725,7 @@
 "price_label": "SAR 99",
 "note": "Price benchmark SAR 99",
 "date": "30/10/2026",
-"id": "m228",
+"id": "m229",
 "img": "b11352f09fc7b498.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0F5QF82DX"
@@ -4710,7 +4744,7 @@
 "price_label": "",
 "note": "Confirms chopper demand; 49 live chopper ads in KSA",
 "date": "30/10/2026",
-"id": "m229",
+"id": "m230",
 "img": "7a58d1b74650732e.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B08Y8FBRF8"
@@ -4729,7 +4763,7 @@
 "price_label": "",
 "note": "Chopper/grinder category",
 "date": "30/10/2026",
-"id": "m230",
+"id": "m231",
 "img": "ee7eadc36d7ef2ae.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B06WWN6SQP"
@@ -4748,7 +4782,7 @@
 "price_label": "SAR 89",
 "note": "Electric: gate fail; longest in category",
 "date": "30/10/2026",
-"id": "m231",
+"id": "m232",
 "img": "ae35004be7bb733a.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CD5YG5BF"
@@ -4767,7 +4801,7 @@
 "price_label": "",
 "note": "43 live posture ads in KSA",
 "date": "30/10/2026",
-"id": "m232",
+"id": "m233",
 "img": "f18bfab5868dad8f.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0BDZPWY73"
@@ -4786,7 +4820,7 @@
 "price_label": "",
 "note": "Same product, 3rd advertiser",
 "date": "30/10/2026",
-"id": "m233",
+"id": "m234",
 "img": "f18bfab5868dad8f.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0BDZPWY73"
@@ -4805,7 +4839,7 @@
 "price_label": "",
 "note": "Still running since 3 Oct (was 72 days)",
 "date": "30/10/2026",
-"id": "m234",
+"id": "m235",
 "img": "f075a49333a73ca5.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0FQ9WBMTS"
@@ -4824,7 +4858,7 @@
 "price_label": "",
 "note": "Liquid: gate fail; still running",
 "date": "30/10/2026",
-"id": "m235",
+"id": "m236",
 "img": "6e394b1a21d1ee2c.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B09S4N48DQ"
@@ -4843,7 +4877,7 @@
 "price_label": "",
 "note": "Also advertised in Qatar (81 days); check if battery",
 "date": "30/10/2026",
-"id": "m236",
+"id": "m237",
 "img": "37db80af73f818f0.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CT2WSCKP"
@@ -4862,7 +4896,7 @@
 "price_label": "",
 "note": "Matches sunglasses candidate",
 "date": "30/10/2026",
-"id": "m237",
+"id": "m238",
 "img": "a5b04e85475679c1.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B07RC3GT4T"
@@ -4881,7 +4915,7 @@
 "price_label": "",
 "note": "Bulky",
 "date": "30/10/2026",
-"id": "m238",
+"id": "m239",
 "img": "b506d5c678e85742.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0G2W8T7B6"
@@ -4900,7 +4934,7 @@
 "price_label": "",
 "note": "110 live heel-pain ads in Kuwait",
 "date": "30/10/2026",
-"id": "m239",
+"id": "m240",
 "img": "3f537b34287631d0.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0BPWC6HDQ"
@@ -4919,7 +4953,7 @@
 "price_label": "",
 "note": "Close to heel-cup idea; check product",
 "date": "30/10/2026",
-"id": "m240",
+"id": "m241",
 "img": "faf6cbfe4f751398.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B09NTL8146"
@@ -4938,7 +4972,7 @@
 "price_label": "",
 "note": "Foot support category",
 "date": "30/10/2026",
-"id": "m241",
+"id": "m242",
 "img": "eb8b97f105f19816.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CMYF53RT"
@@ -4957,7 +4991,7 @@
 "price_label": "",
 "note": "Still running since 3 Oct (was 70 days)",
 "date": "30/10/2026",
-"id": "m242",
+"id": "m243",
 "img": "2815afedc304553e.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0C3H556R5"
@@ -4976,7 +5010,7 @@
 "price_label": "",
 "note": "Same advertiser as Kuwait",
 "date": "30/10/2026",
-"id": "m243",
+"id": "m244",
 "img": "37db80af73f818f0.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CT2WSCKP"
@@ -4995,7 +5029,7 @@
 "price_label": "",
 "note": "Heavy: gate fail; still running",
 "date": "30/10/2026",
-"id": "m244",
+"id": "m245",
 "img": "85fb30d7513a1253.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CSJXXZ8K"
@@ -5014,7 +5048,7 @@
 "price_label": "",
 "note": "Battery: gate fail",
 "date": "30/10/2026",
-"id": "m245",
+"id": "m246",
 "img": "4ebed75e493de060.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0HHHR5YHZ"
@@ -5033,7 +5067,7 @@
 "price_label": "1.5 OMR",
 "note": "Too cheap alone; bundle only",
 "date": "30/10/2026",
-"id": "m246",
+"id": "m247",
 "img": "8afa4c71ea891a5d.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0HGBD4YWC"
@@ -5052,7 +5086,7 @@
 "price_label": "19.99 OMR",
 "note": "Heavy/battery: gate fail",
 "date": "30/10/2026",
-"id": "m247",
+"id": "m248",
 "img": "a2b5365539e67437.jpg",
 "ref": true,
 "ref_url": "https://www.amazon.ae/dp/B0CS3B7MD8"
@@ -5076,7 +5110,7 @@
 "published": "29/10/2026",
 "date": "09/11/2026",
 "yt": "uJ5vPJ-hGgc",
-"id": "y248",
+"id": "y249",
 "img": "ff63091414f79aeb.jpg"
 },
 {
@@ -5098,7 +5132,7 @@
 "published": "02/10/2026",
 "date": "12/10/2026",
 "yt": "xtUEmdKeC_8",
-"id": "y249",
+"id": "y250",
 "img": "bc0af2e2342fd3d3.jpg"
 },
 {
@@ -5120,7 +5154,7 @@
 "published": "11/11/2026",
 "date": "23/11/2026",
 "yt": "TdF0e2EXHtY",
-"id": "y250",
+"id": "y251",
 "img": "965c91cf1cfa9725.jpg"
 },
 {
@@ -5142,7 +5176,7 @@
 "published": "24/09/2026",
 "date": "03/10/2026",
 "yt": "u1-RU1Bn0c4",
-"id": "y251",
+"id": "y252",
 "img": "f025d472d767b669.jpg"
 },
 {
@@ -5164,7 +5198,7 @@
 "published": "28/10/2026",
 "date": "09/11/2026",
 "yt": "ZnLdfZ2vTkI",
-"id": "y252",
+"id": "y253",
 "img": "20bb4dd63074b8be.jpg"
 },
 {
@@ -5182,7 +5216,7 @@
 "published": "13/10/2026",
 "date": "26/10/2026",
 "yt": "QVv3mQzlrN0",
-"id": "y253",
+"id": "y254",
 "img": "6ec43d79b95ae762.jpg"
 },
 {
@@ -5204,7 +5238,7 @@
 "published": "06/10/2026",
 "date": "19/10/2026",
 "yt": "p52mbzhBsfw",
-"id": "y254",
+"id": "y255",
 "img": "eb67ccf19390f051.jpg"
 },
 {
@@ -5226,8 +5260,30 @@
 "published": "11/11/2026",
 "date": "23/11/2026",
 "yt": "FDNbcfMaF6o",
-"id": "y255",
+"id": "y256",
 "img": "d878fc906b588ec3.jpg"
+},
+{
+"type": "YouTube",
+"title": "Tom & jerry ToothBrush | Cute aur best hai 😍 #product #online #meesho #amazonfinds",
+"url": "https://www.youtube.com/watch?v=0Gz2JjWUiM0",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "The Aarush finds",
+"query": "amazon finds",
+"views": 9496512.0,
+"likes": 68440.0,
+"comments": 288.0,
+"published": "21/11/2026",
+"date": "30/11/2026",
+"yt": "0Gz2JjWUiM0",
+"id": "y257",
+"img": "7a5019be22dad9b5.jpg"
 },
 {
 "type": "YouTube",
@@ -5248,7 +5304,7 @@
 "published": "08/11/2026",
 "date": "16/11/2026",
 "yt": "3jxwL1SVeBE",
-"id": "y256",
+"id": "y258",
 "img": "6235c14e15428044.jpg"
 },
 {
@@ -5270,7 +5326,7 @@
 "published": "21/10/2026",
 "date": "02/11/2026",
 "yt": "jod0VRBQiYE",
-"id": "y257",
+"id": "y259",
 "img": "d4f902fe73b2b643.jpg"
 },
 {
@@ -5289,7 +5345,7 @@
 "published": "17/10/2026",
 "date": "26/10/2026",
 "yt": "IxJSU7wVTfk",
-"id": "y258",
+"id": "y260",
 "img": "5c8c245b7829e1dd.jpg"
 },
 {
@@ -5311,7 +5367,7 @@
 "published": "18/10/2026",
 "date": "26/10/2026",
 "yt": "51-JrldTbWg",
-"id": "y259",
+"id": "y261",
 "img": "f30f371caa764e3e.jpg"
 },
 {
@@ -5333,7 +5389,7 @@
 "published": "19/10/2026",
 "date": "02/11/2026",
 "yt": "7LTQ89YwnYQ",
-"id": "y260",
+"id": "y262",
 "img": "73824917b511cf2c.jpg"
 },
 {
@@ -5355,7 +5411,7 @@
 "published": "15/11/2026",
 "date": "23/11/2026",
 "yt": "-_qreuqC0Oc",
-"id": "y261",
+"id": "y263",
 "img": "6a363ffaf162c6db.jpg"
 },
 {
@@ -5377,7 +5433,7 @@
 "published": "29/09/2026",
 "date": "12/10/2026",
 "yt": "AZZ3Ve_enpI",
-"id": "y262",
+"id": "y264",
 "img": "ed2e25387a80b689.jpg"
 },
 {
@@ -5398,7 +5454,7 @@
 "published": "27/09/2026",
 "date": "05/10/2026",
 "yt": "1t9nqw6SfO0",
-"id": "y263",
+"id": "y265",
 "img": "ba8ee54a0ffda177.jpg"
 },
 {
@@ -5420,7 +5476,7 @@
 "published": "13/11/2026",
 "date": "16/11/2026",
 "yt": "IeN9J-FrnSM",
-"id": "y264",
+"id": "y266",
 "img": "f73dc39636d5bec0.jpg"
 },
 {
@@ -5442,7 +5498,7 @@
 "published": "23/10/2026",
 "date": "02/11/2026",
 "yt": "YXwHuSyVe4k",
-"id": "y265",
+"id": "y267",
 "img": "56458b81ac886bdd.jpg"
 },
 {
@@ -5464,8 +5520,29 @@
 "published": "20/09/2026",
 "date": "03/10/2026",
 "yt": "BQIwRiMxHXc",
-"id": "y266",
+"id": "y268",
 "img": "45fe638bb5a36103.jpg"
+},
+{
+"type": "YouTube",
+"title": "Automatic Foaming Dispenser And 2Ta Foam Liquid Dispenser Unboxing 🔥",
+"url": "https://www.youtube.com/watch?v=wzdL8UHBn8c",
+"countries": [
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "As Short",
+"query": "unboxing gadgets",
+"views": 6375474.0,
+"likes": 32200.0,
+"comments": 13.0,
+"published": "27/11/2026",
+"date": "30/11/2026",
+"yt": "wzdL8UHBn8c",
+"id": "y269",
+"img": "c59315e9130ed00c.jpg"
 },
 {
 "type": "YouTube",
@@ -5486,7 +5563,7 @@
 "published": "16/10/2026",
 "date": "26/10/2026",
 "yt": "fmOz8LwuqzY",
-"id": "y267",
+"id": "y270",
 "img": "ee15b3a4d018a55f.jpg"
 },
 {
@@ -5508,7 +5585,7 @@
 "published": "20/09/2026",
 "date": "03/10/2026",
 "yt": "rPSDGVo1QeY",
-"id": "y268",
+"id": "y271",
 "img": "59f904cbfeddf456.jpg"
 },
 {
@@ -5527,7 +5604,7 @@
 "published": "13/10/2026",
 "date": "26/10/2026",
 "yt": "_RjsF8VjDUA",
-"id": "y269",
+"id": "y272",
 "img": "efe4dba46efa6fe1.jpg"
 },
 {
@@ -5549,7 +5626,7 @@
 "published": "26/10/2026",
 "date": "02/11/2026",
 "yt": "ewIFSTyydzs",
-"id": "y270",
+"id": "y273",
 "img": "f655e67e18bbc55f.jpg"
 },
 {
@@ -5571,8 +5648,30 @@
 "published": "07/10/2026",
 "date": "19/10/2026",
 "yt": "xrJIiCjnif0",
-"id": "y271",
+"id": "y274",
 "img": "3b25fce019aacbe8.jpg"
+},
+{
+"type": "YouTube",
+"title": "Latest cylindrical shaped stainless steel tea infuser basket for kitchen #amazonfinds #viralreels",
+"url": "https://www.youtube.com/watch?v=O6vcPX9KWZ8",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "That Glam Ritu",
+"query": "amazon finds",
+"views": 5807329.0,
+"likes": 24321.0,
+"comments": 73.0,
+"published": "27/11/2026",
+"date": "30/11/2026",
+"yt": "O6vcPX9KWZ8",
+"id": "y275",
+"img": "ddadb716ae3ce1b7.jpg"
 },
 {
 "type": "YouTube",
@@ -5592,7 +5691,7 @@
 "published": "01/11/2026",
 "date": "09/11/2026",
 "yt": "v9wYSebfh4o",
-"id": "y272",
+"id": "y276",
 "img": "2546a8be07bfbafc.jpg"
 },
 {
@@ -5614,7 +5713,7 @@
 "published": "28/10/2026",
 "date": "09/11/2026",
 "yt": "dp9U2jdh2ck",
-"id": "y273",
+"id": "y277",
 "img": "abb41bd888b8f6dd.jpg"
 },
 {
@@ -5636,7 +5735,7 @@
 "published": "22/10/2026",
 "date": "26/10/2026",
 "yt": "tTJFfhaOQ-g",
-"id": "y274",
+"id": "y278",
 "img": "6c99280bbe2810da.jpg"
 },
 {
@@ -5658,7 +5757,7 @@
 "published": "21/10/2026",
 "date": "26/10/2026",
 "yt": "jDWqDTTXTlY",
-"id": "y275",
+"id": "y279",
 "img": "29692ac02e703b9e.jpg"
 },
 {
@@ -5680,7 +5779,7 @@
 "published": "13/11/2026",
 "date": "16/11/2026",
 "yt": "o3l1opOAzAg",
-"id": "y276",
+"id": "y280",
 "img": "74f12175a13acbf6.jpg"
 },
 {
@@ -5702,7 +5801,7 @@
 "published": "02/10/2026",
 "date": "12/10/2026",
 "yt": "QDaO3sKAfKU",
-"id": "y277",
+"id": "y281",
 "img": "2fa0a22018aaf7ed.jpg"
 },
 {
@@ -5724,8 +5823,26 @@
 "published": "19/10/2026",
 "date": "02/11/2026",
 "yt": "0v_1mLrEu5Y",
-"id": "y278",
+"id": "y282",
 "img": "660a66fdc3008ff5.jpg"
+},
+{
+"type": "YouTube",
+"title": "unique geometry box part -2 #gadget #productreview #unboxing #stationery #shorts",
+"url": "https://www.youtube.com/watch?v=KFm_8x2fk4I",
+"countries": [
+"Kuwait"
+],
+"source": "Gaurav Maurya",
+"query": "unboxing gadgets",
+"views": 5186437.0,
+"likes": 180726.0,
+"comments": 14088.0,
+"published": "20/11/2026",
+"date": "30/11/2026",
+"yt": "KFm_8x2fk4I",
+"id": "y283",
+"img": "193b5cdae7293d04.jpg"
 },
 {
 "type": "YouTube",
@@ -5746,7 +5863,7 @@
 "published": "21/09/2026",
 "date": "05/10/2026",
 "yt": "LlhTEttKcwQ",
-"id": "y279",
+"id": "y284",
 "img": "1e4493167af01c38.jpg"
 },
 {
@@ -5768,7 +5885,7 @@
 "published": "28/09/2026",
 "date": "12/10/2026",
 "yt": "LNZIhKPSrXY",
-"id": "y280",
+"id": "y285",
 "img": "527eff513f195a05.jpg"
 },
 {
@@ -5790,7 +5907,7 @@
 "published": "27/10/2026",
 "date": "09/11/2026",
 "yt": "9TlGgG7ioOU",
-"id": "y281",
+"id": "y286",
 "img": "8abc2fbfe45da7fb.jpg"
 },
 {
@@ -5812,7 +5929,7 @@
 "published": "30/10/2026",
 "date": "02/11/2026",
 "yt": "oUF4uvkrgRw",
-"id": "y282",
+"id": "y287",
 "img": "6ade60b94d67ad0c.jpg"
 },
 {
@@ -5834,7 +5951,7 @@
 "published": "11/10/2026",
 "date": "19/10/2026",
 "yt": "qZAgXS9zeVk",
-"id": "y283",
+"id": "y288",
 "img": "85bd2f3ef30df8ed.jpg"
 },
 {
@@ -5856,7 +5973,7 @@
 "published": "19/09/2026",
 "date": "03/10/2026",
 "yt": "0nJm0-1Vjvo",
-"id": "y284",
+"id": "y289",
 "img": "560fa0ae75680dde.jpg"
 },
 {
@@ -5878,7 +5995,7 @@
 "published": "21/10/2026",
 "date": "02/11/2026",
 "yt": "VcEcbTKhET0",
-"id": "y285",
+"id": "y290",
 "img": "70b676fe8ce7ae28.jpg"
 },
 {
@@ -5900,7 +6017,7 @@
 "published": "26/09/2026",
 "date": "05/10/2026",
 "yt": "ZI_JpzKc13I",
-"id": "y286",
+"id": "y291",
 "img": "daf82f3fd6ae87c2.jpg"
 },
 {
@@ -5922,7 +6039,7 @@
 "published": "24/10/2026",
 "date": "02/11/2026",
 "yt": "dLSlklUmhfI",
-"id": "y287",
+"id": "y292",
 "img": "6168cf4a60e3aced.jpg"
 },
 {
@@ -5944,7 +6061,7 @@
 "published": "24/10/2026",
 "date": "02/11/2026",
 "yt": "veQ4cveZ-ro",
-"id": "y288",
+"id": "y293",
 "img": "1b4c9d4922efa1df.jpg"
 },
 {
@@ -5966,7 +6083,7 @@
 "published": "10/11/2026",
 "date": "23/11/2026",
 "yt": "EjaJgje16BQ",
-"id": "y289",
+"id": "y294",
 "img": "41a810db6dc46097.jpg"
 },
 {
@@ -5988,7 +6105,7 @@
 "published": "02/10/2026",
 "date": "12/10/2026",
 "yt": "YV55rCt3S2c",
-"id": "y290",
+"id": "y295",
 "img": "741b13f0c8af1424.jpg"
 },
 {
@@ -6010,7 +6127,7 @@
 "published": "28/09/2026",
 "date": "12/10/2026",
 "yt": "SFZCCwznp1Y",
-"id": "y291",
+"id": "y296",
 "img": "41dc71e423f0d6a4.jpg"
 },
 {
@@ -6032,7 +6149,7 @@
 "published": "19/09/2026",
 "date": "03/10/2026",
 "yt": "NaS9MfBWvyg",
-"id": "y292",
+"id": "y297",
 "img": "74b6c395ab03c25f.jpg"
 },
 {
@@ -6054,7 +6171,7 @@
 "published": "13/11/2026",
 "date": "23/11/2026",
 "yt": "hmK9C2Uclfc",
-"id": "y293",
+"id": "y298",
 "img": "d22ae69e51bf04f3.jpg"
 },
 {
@@ -6076,7 +6193,7 @@
 "published": "28/10/2026",
 "date": "09/11/2026",
 "yt": "XNXPWzNog7M",
-"id": "y294",
+"id": "y299",
 "img": "899a0746fae3be8c.jpg"
 },
 {
@@ -6098,7 +6215,7 @@
 "published": "18/10/2026",
 "date": "26/10/2026",
 "yt": "XK5wZbhAaVs",
-"id": "y295",
+"id": "y300",
 "img": "9bf10bbe7b1fc584.jpg"
 },
 {
@@ -6120,7 +6237,7 @@
 "published": "30/09/2026",
 "date": "12/10/2026",
 "yt": "xvDltGHNql8",
-"id": "y296",
+"id": "y301",
 "img": "988bc0fc3109ed1b.jpg"
 },
 {
@@ -6142,7 +6259,7 @@
 "published": "04/10/2026",
 "date": "12/10/2026",
 "yt": "Mzy5D2RGdio",
-"id": "y297",
+"id": "y302",
 "img": "3feb1c85361de96b.jpg"
 },
 {
@@ -6164,7 +6281,7 @@
 "published": "17/10/2026",
 "date": "26/10/2026",
 "yt": "q6kxABAOF_E",
-"id": "y298",
+"id": "y303",
 "img": "9b5354e4e75231d0.jpg"
 },
 {
@@ -6186,7 +6303,7 @@
 "published": "12/10/2026",
 "date": "19/10/2026",
 "yt": "uchwc-W5SsA",
-"id": "y299",
+"id": "y304",
 "img": "d0ac2a991bba2d6e.jpg"
 },
 {
@@ -6208,7 +6325,7 @@
 "published": "12/10/2026",
 "date": "19/10/2026",
 "yt": "WSOwdeNw8ZA",
-"id": "y300",
+"id": "y305",
 "img": "790c8b8a9df4bd60.jpg"
 },
 {
@@ -6230,8 +6347,29 @@
 "published": "14/11/2026",
 "date": "23/11/2026",
 "yt": "ZGXvNJUqXmw",
-"id": "y301",
+"id": "y306",
 "img": "f98f2806c0173975.jpg"
+},
+{
+"type": "YouTube",
+"title": "Vivo Ne Bheja Mystery Box 🎁 #Shorts #Viral",
+"url": "https://www.youtube.com/watch?v=tWoT6XScso0",
+"countries": [
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "TECHOOB",
+"query": "unboxing gadgets",
+"views": 3898784.0,
+"likes": 149087.0,
+"comments": 225.0,
+"published": "26/11/2026",
+"date": "30/11/2026",
+"yt": "tWoT6XScso0",
+"id": "y307",
+"img": "4a8c49839b1bf40b.jpg"
 },
 {
 "type": "YouTube",
@@ -6252,7 +6390,7 @@
 "published": "16/11/2026",
 "date": "23/11/2026",
 "yt": "38clSWe2qTI",
-"id": "y302",
+"id": "y308",
 "img": "d26cf7c7868709af.jpg"
 },
 {
@@ -6274,7 +6412,7 @@
 "published": "14/11/2026",
 "date": "23/11/2026",
 "yt": "_sZHO3VxlRE",
-"id": "y303",
+"id": "y309",
 "img": "c6eed086b8bd2709.jpg"
 },
 {
@@ -6296,7 +6434,7 @@
 "published": "03/11/2026",
 "date": "09/11/2026",
 "yt": "7UOuruyFvDY",
-"id": "y304",
+"id": "y310",
 "img": "7fb4576240161d7f.jpg"
 },
 {
@@ -6318,7 +6456,7 @@
 "published": "10/11/2026",
 "date": "23/11/2026",
 "yt": "umHUv44PhiY",
-"id": "y305",
+"id": "y311",
 "img": "477e561b6422147e.jpg"
 },
 {
@@ -6340,7 +6478,7 @@
 "published": "01/11/2026",
 "date": "09/11/2026",
 "yt": "L6ruXflry4M",
-"id": "y306",
+"id": "y312",
 "img": "2a707e6246ce88f3.jpg"
 },
 {
@@ -6361,7 +6499,7 @@
 "published": "15/10/2026",
 "date": "26/10/2026",
 "yt": "yrpv4eGQhVc",
-"id": "y307",
+"id": "y313",
 "img": "a4af4032507fd1b5.jpg"
 },
 {
@@ -6383,7 +6521,7 @@
 "published": "16/10/2026",
 "date": "26/10/2026",
 "yt": "vtEFVGa3LBw",
-"id": "y308",
+"id": "y314",
 "img": "eef945b34d76be9c.jpg"
 },
 {
@@ -6405,7 +6543,7 @@
 "published": "13/11/2026",
 "date": "23/11/2026",
 "yt": "f_YcPAf0WpE",
-"id": "y309",
+"id": "y315",
 "img": "ddc98d67eff6616f.jpg"
 },
 {
@@ -6426,7 +6564,7 @@
 "published": "21/09/2026",
 "date": "03/10/2026",
 "yt": "hXVY84C5wuc",
-"id": "y310",
+"id": "y316",
 "img": "393247c7bfa64280.jpg"
 },
 {
@@ -6448,7 +6586,7 @@
 "published": "08/10/2026",
 "date": "19/10/2026",
 "yt": "XYAJhJmrlPk",
-"id": "y311",
+"id": "y317",
 "img": "0a56feea9d1abe62.jpg"
 },
 {
@@ -6470,7 +6608,7 @@
 "published": "06/10/2026",
 "date": "19/10/2026",
 "yt": "yDgmNs4I1BE",
-"id": "y312",
+"id": "y318",
 "img": "14f8ae12647b9a8a.jpg"
 },
 {
@@ -6492,8 +6630,26 @@
 "published": "15/11/2026",
 "date": "23/11/2026",
 "yt": "EYZ50HscGaw",
-"id": "y313",
+"id": "y319",
 "img": "de8b29bf3ac762fe.jpg"
+},
+{
+"type": "YouTube",
+"title": "12 in 1 Nicer Dicer Vegetable Cutter Vs Manual Fruit Cutter Machine Unboxing🔥",
+"url": "https://www.youtube.com/watch?v=XWGRerSB-Gk",
+"countries": [
+"UAE"
+],
+"source": "Mr Hassan Toys ",
+"query": "unboxing gadgets",
+"views": 3233082.0,
+"likes": 17366.0,
+"comments": 3.0,
+"published": "24/11/2026",
+"date": "30/11/2026",
+"yt": "XWGRerSB-Gk",
+"id": "y320",
+"img": "47ff57551a570ce4.jpg"
 },
 {
 "type": "YouTube",
@@ -6514,7 +6670,7 @@
 "published": "19/09/2026",
 "date": "03/10/2026",
 "yt": "f363W_CQARo",
-"id": "y314",
+"id": "y321",
 "img": "b4de172d9b2988b0.jpg"
 },
 {
@@ -6536,7 +6692,7 @@
 "published": "23/09/2026",
 "date": "05/10/2026",
 "yt": "pslMEc6Qc84",
-"id": "y315",
+"id": "y322",
 "img": "6db6d2a6c2a0422d.jpg"
 },
 {
@@ -6558,7 +6714,7 @@
 "published": "23/09/2026",
 "date": "03/10/2026",
 "yt": "BJkl2SyvQ4A",
-"id": "y316",
+"id": "y323",
 "img": "aa5886ea49927f45.jpg"
 },
 {
@@ -6580,7 +6736,7 @@
 "published": "02/11/2026",
 "date": "16/11/2026",
 "yt": "l4S9nqFDMEc",
-"id": "y317",
+"id": "y324",
 "img": "a068fa05034804ed.jpg"
 },
 {
@@ -6602,7 +6758,7 @@
 "published": "07/10/2026",
 "date": "19/10/2026",
 "yt": "Mnd2BUIrBAI",
-"id": "y318",
+"id": "y325",
 "img": "f898ab3fd8435334.jpg"
 },
 {
@@ -6624,7 +6780,7 @@
 "published": "06/10/2026",
 "date": "19/10/2026",
 "yt": "WZTqUw7Wozc",
-"id": "y319",
+"id": "y326",
 "img": "c815db336dddf3cd.jpg"
 },
 {
@@ -6646,7 +6802,7 @@
 "published": "11/10/2026",
 "date": "19/10/2026",
 "yt": "yoFkM8d273A",
-"id": "y320",
+"id": "y327",
 "img": "8c4515f42a8e0319.jpg"
 },
 {
@@ -6668,7 +6824,7 @@
 "published": "20/10/2026",
 "date": "26/10/2026",
 "yt": "KpdrAwXnj9w",
-"id": "y321",
+"id": "y328",
 "img": "38567149e0f9b513.jpg"
 },
 {
@@ -6690,7 +6846,7 @@
 "published": "09/10/2026",
 "date": "12/10/2026",
 "yt": "7aWsiOEleWg",
-"id": "y322",
+"id": "y329",
 "img": "dda4f735ba529944.jpg"
 },
 {
@@ -6712,7 +6868,7 @@
 "published": "29/10/2026",
 "date": "09/11/2026",
 "yt": "50ES9eEU1MU",
-"id": "y323",
+"id": "y330",
 "img": "599401423732fa6a.jpg"
 },
 {
@@ -6734,7 +6890,7 @@
 "published": "09/11/2026",
 "date": "23/11/2026",
 "yt": "xM8-lWm7YjU",
-"id": "y324",
+"id": "y331",
 "img": "90bbc21ae84880fd.jpg"
 },
 {
@@ -6756,7 +6912,7 @@
 "published": "06/11/2026",
 "date": "16/11/2026",
 "yt": "5pLpIzoU6VI",
-"id": "y325",
+"id": "y332",
 "img": "3e3d37ec017a7f25.jpg"
 },
 {
@@ -6778,7 +6934,7 @@
 "published": "23/10/2026",
 "date": "02/11/2026",
 "yt": "pJHrNagd-Po",
-"id": "y326",
+"id": "y333",
 "img": "98cb77bac1800dce.jpg"
 },
 {
@@ -6800,7 +6956,7 @@
 "published": "04/10/2026",
 "date": "12/10/2026",
 "yt": "MVYg_fj8b64",
-"id": "y327",
+"id": "y334",
 "img": "afb360ce1899a08a.jpg"
 },
 {
@@ -6822,7 +6978,7 @@
 "published": "23/09/2026",
 "date": "03/10/2026",
 "yt": "CyxDI740rMY",
-"id": "y328",
+"id": "y335",
 "img": "be5b9eaeb1d0cdd4.jpg"
 },
 {
@@ -6844,7 +7000,7 @@
 "published": "22/09/2026",
 "date": "05/10/2026",
 "yt": "maDRvmTs5Hk",
-"id": "y329",
+"id": "y336",
 "img": "2ad74d3914208155.jpg"
 },
 {
@@ -6866,8 +7022,30 @@
 "published": "27/10/2026",
 "date": "09/11/2026",
 "yt": "BgaoNNQ8JK4",
-"id": "y330",
+"id": "y337",
 "img": "05916618ac655faf.jpg"
+},
+{
+"type": "YouTube",
+"title": "I TRIED THE MOST WEIRDEST PRODUCTS",
+"url": "https://www.youtube.com/watch?v=73JQeYip20Q",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "TechShot",
+"query": "unboxing gadgets",
+"views": 2844628.0,
+"likes": 53110.0,
+"comments": 1451.0,
+"published": "21/11/2026",
+"date": "30/11/2026",
+"yt": "73JQeYip20Q",
+"id": "y338",
+"img": "82ca8046cabe4f06.jpg"
 },
 {
 "type": "YouTube",
@@ -6888,7 +7066,7 @@
 "published": "14/10/2026",
 "date": "26/10/2026",
 "yt": "YUoMvQpSYSc",
-"id": "y331",
+"id": "y339",
 "img": "494406e537eb0fd2.jpg"
 },
 {
@@ -6909,7 +7087,7 @@
 "published": "16/11/2026",
 "date": "23/11/2026",
 "yt": "l675KDVVWXs",
-"id": "y332",
+"id": "y340",
 "img": "ba405d85ed2d0213.jpg"
 },
 {
@@ -6928,7 +7106,7 @@
 "published": "15/10/2026",
 "date": "26/10/2026",
 "yt": "klyPt9Ilqc4",
-"id": "y333",
+"id": "y341",
 "img": "18d2e48d8887f67c.jpg"
 },
 {
@@ -6950,7 +7128,7 @@
 "published": "20/10/2026",
 "date": "02/11/2026",
 "yt": "A7x-SxlTpuo",
-"id": "y334",
+"id": "y342",
 "img": "23493fa431c3711b.jpg"
 },
 {
@@ -6972,7 +7150,7 @@
 "published": "03/10/2026",
 "date": "12/10/2026",
 "yt": "kC2paDIgUeA",
-"id": "y335",
+"id": "y343",
 "img": "3f5dc2deb4cf6a23.jpg"
 },
 {
@@ -6993,7 +7171,7 @@
 "published": "01/10/2026",
 "date": "05/10/2026",
 "yt": "wqs0EZddylw",
-"id": "y336",
+"id": "y344",
 "img": "1400c46fcdb9cd36.jpg"
 },
 {
@@ -7015,7 +7193,7 @@
 "published": "13/10/2026",
 "date": "26/10/2026",
 "yt": "p_N-jF8IkJ8",
-"id": "y337",
+"id": "y345",
 "img": "e59c7663590fd30c.jpg"
 },
 {
@@ -7037,7 +7215,7 @@
 "published": "05/11/2026",
 "date": "09/11/2026",
 "yt": "PFNSqG95pks",
-"id": "y338",
+"id": "y346",
 "img": "1d7155bd37d946b4.jpg"
 },
 {
@@ -7059,30 +7237,8 @@
 "published": "05/10/2026",
 "date": "12/10/2026",
 "yt": "cN7zfUmYiPk",
-"id": "y339",
+"id": "y347",
 "img": "046882cb73a2455a.jpg"
-},
-{
-"type": "YouTube",
-"title": "unique geometry box part -2 #gadget #productreview #unboxing #stationery #shorts",
-"url": "https://www.youtube.com/watch?v=KFm_8x2fk4I",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "Gaurav Maurya",
-"query": "unboxing gadgets",
-"views": 2545598.0,
-"likes": 93102.0,
-"comments": 7408.0,
-"published": "20/11/2026",
-"date": "23/11/2026",
-"yt": "KFm_8x2fk4I",
-"id": "y340",
-"img": "193b5cdae7293d04.jpg"
 },
 {
 "type": "YouTube",
@@ -7103,7 +7259,7 @@
 "published": "09/11/2026",
 "date": "16/11/2026",
 "yt": "DAFbtt7egy8",
-"id": "y341",
+"id": "y348",
 "img": "f1d7f6fc3798e1e4.jpg"
 },
 {
@@ -7125,7 +7281,7 @@
 "published": "29/10/2026",
 "date": "09/11/2026",
 "yt": "Q35QinmzT-s",
-"id": "y342",
+"id": "y349",
 "img": "9e5d16195a1fc8ec.jpg"
 },
 {
@@ -7147,7 +7303,7 @@
 "published": "18/10/2026",
 "date": "26/10/2026",
 "yt": "MOeoL0z8ghc",
-"id": "y343",
+"id": "y350",
 "img": "d3ecb1d3b43ef84f.jpg"
 },
 {
@@ -7165,7 +7321,7 @@
 "published": "26/10/2026",
 "date": "09/11/2026",
 "yt": "Vbd9VrIypgk",
-"id": "y344",
+"id": "y351",
 "img": "29064efd5196e7d0.jpg"
 },
 {
@@ -7187,7 +7343,7 @@
 "published": "21/10/2026",
 "date": "02/11/2026",
 "yt": "_4ELeWAgMwo",
-"id": "y345",
+"id": "y352",
 "img": "c781c2461fe1a449.jpg"
 },
 {
@@ -7208,7 +7364,7 @@
 "published": "27/09/2026",
 "date": "05/10/2026",
 "yt": "Bsmt2wjj65Y",
-"id": "y346",
+"id": "y353",
 "img": "d1472b87f60113be.jpg"
 },
 {
@@ -7230,7 +7386,7 @@
 "published": "02/11/2026",
 "date": "16/11/2026",
 "yt": "fGmk5A31Rhw",
-"id": "y347",
+"id": "y354",
 "img": "3df718fcc5826a3f.jpg"
 },
 {
@@ -7252,7 +7408,7 @@
 "published": "02/10/2026",
 "date": "12/10/2026",
 "yt": "9NcvibfH0KM",
-"id": "y348",
+"id": "y355",
 "img": "dcb23800a1998cf3.jpg"
 },
 {
@@ -7274,7 +7430,7 @@
 "published": "10/11/2026",
 "date": "16/11/2026",
 "yt": "kD7_uVsTmMk",
-"id": "y349",
+"id": "y356",
 "img": "8adb909d89f55eec.jpg"
 },
 {
@@ -7296,7 +7452,7 @@
 "published": "23/09/2026",
 "date": "05/10/2026",
 "yt": "PS_WjURRB0c",
-"id": "y350",
+"id": "y357",
 "img": "3b1f89236de7e883.jpg"
 },
 {
@@ -7318,7 +7474,7 @@
 "published": "24/09/2026",
 "date": "03/10/2026",
 "yt": "18UhK4M94TY",
-"id": "y351",
+"id": "y358",
 "img": "a8209ef7da211a93.jpg"
 },
 {
@@ -7340,7 +7496,7 @@
 "published": "22/10/2026",
 "date": "02/11/2026",
 "yt": "gkkpx5JDm8c",
-"id": "y352",
+"id": "y359",
 "img": "b82db3ec52d859d5.jpg"
 },
 {
@@ -7362,7 +7518,7 @@
 "published": "01/11/2026",
 "date": "09/11/2026",
 "yt": "n4YxQ_8EVq8",
-"id": "y353",
+"id": "y360",
 "img": "8f270ebf8eacd7ec.jpg"
 },
 {
@@ -7384,7 +7540,7 @@
 "published": "21/10/2026",
 "date": "02/11/2026",
 "yt": "CsfDufV6zNM",
-"id": "y354",
+"id": "y361",
 "img": "04640143133afc19.jpg"
 },
 {
@@ -7406,7 +7562,7 @@
 "published": "20/09/2026",
 "date": "03/10/2026",
 "yt": "gGtCElKk0Fs",
-"id": "y355",
+"id": "y362",
 "img": "6aa86c58107875f9.jpg"
 },
 {
@@ -7428,7 +7584,7 @@
 "published": "03/10/2026",
 "date": "12/10/2026",
 "yt": "uXMsc6CZXY0",
-"id": "y356",
+"id": "y363",
 "img": "4996d4f9b5e46725.jpg"
 },
 {
@@ -7449,8 +7605,30 @@
 "published": "21/11/2026",
 "date": "23/11/2026",
 "yt": "CxYFmlVDEhY",
-"id": "y357",
+"id": "y364",
 "img": "e51306dfbbc1a8ce.jpg"
+},
+{
+"type": "YouTube",
+"title": "Huge wardrobe for storage😍| Amazon Finds🛒| Aarti Jalgaonkar #viral #amzonmustbuy #ajcontent #home",
+"url": "https://www.youtube.com/watch?v=zBGOoKsfg5Y",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "Haulin’ with Aaru 🌸💕",
+"query": "amazon finds",
+"views": 2010956.0,
+"likes": 27530.0,
+"comments": 303.0,
+"published": "25/11/2026",
+"date": "30/11/2026",
+"yt": "zBGOoKsfg5Y",
+"id": "y365",
+"img": "5201cfe8743da9d9.jpg"
 },
 {
 "type": "YouTube",
@@ -7471,7 +7649,7 @@
 "published": "27/10/2026",
 "date": "09/11/2026",
 "yt": "CkhSSmjZD60",
-"id": "y358",
+"id": "y366",
 "img": "bcb339240dd6106b.jpg"
 },
 {
@@ -7493,7 +7671,7 @@
 "published": "27/10/2026",
 "date": "09/11/2026",
 "yt": "VwOnFTtkQY8",
-"id": "y359",
+"id": "y367",
 "img": "ad905c154b3a46e3.jpg"
 },
 {
@@ -7515,7 +7693,7 @@
 "published": "24/09/2026",
 "date": "05/10/2026",
 "yt": "nm-dWrCPLIY",
-"id": "y360",
+"id": "y368",
 "img": "c259c4a649227ad3.jpg"
 },
 {
@@ -7537,7 +7715,7 @@
 "published": "14/10/2026",
 "date": "26/10/2026",
 "yt": "2t4yHQZgOf8",
-"id": "y361",
+"id": "y369",
 "img": "edc5587470d61721.jpg"
 },
 {
@@ -7559,7 +7737,7 @@
 "published": "28/09/2026",
 "date": "05/10/2026",
 "yt": "ijmP5TkBt04",
-"id": "y362",
+"id": "y370",
 "img": "264709c5fa019e35.jpg"
 },
 {
@@ -7581,7 +7759,7 @@
 "published": "04/11/2026",
 "date": "16/11/2026",
 "yt": "uFTDpZ7RS9A",
-"id": "y363",
+"id": "y371",
 "img": "cd0c09a4c874b103.jpg"
 },
 {
@@ -7603,7 +7781,7 @@
 "published": "05/10/2026",
 "date": "12/10/2026",
 "yt": "gvs4f3G4Q7g",
-"id": "y364",
+"id": "y372",
 "img": "6d617c568347b297.jpg"
 },
 {
@@ -7625,7 +7803,7 @@
 "published": "09/10/2026",
 "date": "12/10/2026",
 "yt": "AWgPciz5JdQ",
-"id": "y365",
+"id": "y373",
 "img": "6879e23e2a282b87.jpg"
 },
 {
@@ -7647,7 +7825,7 @@
 "published": "09/10/2026",
 "date": "19/10/2026",
 "yt": "EBBTUGwA_8k",
-"id": "y366",
+"id": "y374",
 "img": "e7cec7d5703f1eca.jpg"
 },
 {
@@ -7669,7 +7847,7 @@
 "published": "24/09/2026",
 "date": "03/10/2026",
 "yt": "ZY_9Rp1WDr0",
-"id": "y367",
+"id": "y375",
 "img": "6184c93352f8c28a.jpg"
 },
 {
@@ -7688,7 +7866,7 @@
 "published": "08/10/2026",
 "date": "19/10/2026",
 "yt": "VJEy4Ye_r7Y",
-"id": "y368",
+"id": "y376",
 "img": "83ae2924cbb3a2b9.jpg"
 },
 {
@@ -7710,7 +7888,7 @@
 "published": "29/09/2026",
 "date": "12/10/2026",
 "yt": "MG-snTgotL8",
-"id": "y369",
+"id": "y377",
 "img": "9bf2af4f8b18898a.jpg"
 },
 {
@@ -7732,7 +7910,7 @@
 "published": "24/09/2026",
 "date": "03/10/2026",
 "yt": "uRTHhbgCJzc",
-"id": "y370",
+"id": "y378",
 "img": "51640a23e458bec2.jpg"
 },
 {
@@ -7750,7 +7928,7 @@
 "published": "13/10/2026",
 "date": "26/10/2026",
 "yt": "kVjBMgswvPw",
-"id": "y371",
+"id": "y379",
 "img": "457f77f7abb3a952.jpg"
 },
 {
@@ -7772,7 +7950,7 @@
 "published": "02/11/2026",
 "date": "16/11/2026",
 "yt": "2oorCIRqa8c",
-"id": "y372",
+"id": "y380",
 "img": "308ca664a003f71c.jpg"
 },
 {
@@ -7794,8 +7972,30 @@
 "published": "10/10/2026",
 "date": "19/10/2026",
 "yt": "mGa5ZkqWn8Q",
-"id": "y373",
+"id": "y381",
 "img": "bd5a53028d7f03a7.jpg"
+},
+{
+"type": "YouTube",
+"title": "6 in one kitchen tool set 😁 #product #online #meesho #amazonfinds",
+"url": "https://www.youtube.com/watch?v=Z4yreVwPlOA",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "The Aarush finds",
+"query": "amazon finds",
+"views": 1727838.0,
+"likes": 16857.0,
+"comments": 75.0,
+"published": "28/11/2026",
+"date": "30/11/2026",
+"yt": "Z4yreVwPlOA",
+"id": "y382",
+"img": "af56f083d6616c17.jpg"
 },
 {
 "type": "YouTube",
@@ -7816,8 +8016,30 @@
 "published": "09/11/2026",
 "date": "16/11/2026",
 "yt": "jA0s0s1PbSA",
-"id": "y374",
+"id": "y383",
 "img": "147093c691488b0d.jpg"
+},
+{
+"type": "YouTube",
+"title": "the WEIRDEST PHONE CASES in the world 🤯 #funny #unboxing #beauty #haul #challenge",
+"url": "https://www.youtube.com/watch?v=_XGr_n7DJmw",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "BubbleKate",
+"query": "unboxing gadgets",
+"views": 1696659.0,
+"likes": 12573.0,
+"comments": 31.0,
+"published": "21/11/2026",
+"date": "30/11/2026",
+"yt": "_XGr_n7DJmw",
+"id": "y384",
+"img": "167718979c52eeb1.jpg"
 },
 {
 "type": "YouTube",
@@ -7838,8 +8060,30 @@
 "published": "27/10/2026",
 "date": "09/11/2026",
 "yt": "3Mc0okAqdFU",
-"id": "y375",
+"id": "y385",
 "img": "526b22831f468245.jpg"
+},
+{
+"type": "YouTube",
+"title": "Top 50 Amazon Black Friday 2026 Deals (Updated Hourly!! 🔥)",
+"url": "https://www.youtube.com/watch?v=z-4jDCUL7EI",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "The Deal Guy",
+"query": "amazon finds",
+"views": 1677895.0,
+"likes": 36355.0,
+"comments": 559.0,
+"published": "19/11/2026",
+"date": "30/11/2026",
+"yt": "z-4jDCUL7EI",
+"id": "y386",
+"img": "eca53efe26c05a3b.jpg"
 },
 {
 "type": "YouTube",
@@ -7860,7 +8104,7 @@
 "published": "21/09/2026",
 "date": "05/10/2026",
 "yt": "HuRyapINGlo",
-"id": "y376",
+"id": "y387",
 "img": "447bf7b92bdcb5ed.jpg"
 },
 {
@@ -7882,7 +8126,7 @@
 "published": "26/09/2026",
 "date": "05/10/2026",
 "yt": "-xyN9K7zl4I",
-"id": "y377",
+"id": "y388",
 "img": "86c6a481b479c48f.jpg"
 },
 {
@@ -7904,7 +8148,7 @@
 "published": "21/10/2026",
 "date": "02/11/2026",
 "yt": "piIRXeJ35aw",
-"id": "y378",
+"id": "y389",
 "img": "6e56b7812bca5c76.jpg"
 },
 {
@@ -7926,7 +8170,7 @@
 "published": "07/11/2026",
 "date": "16/11/2026",
 "yt": "ZdRVJ1bx9eQ",
-"id": "y379",
+"id": "y390",
 "img": "a0cf00c4ec7c4b3b.jpg"
 },
 {
@@ -7944,7 +8188,7 @@
 "published": "20/09/2026",
 "date": "03/10/2026",
 "yt": "QI1JU0PRYWY",
-"id": "y380",
+"id": "y391",
 "img": "7fd51312646cccde.jpg"
 },
 {
@@ -7966,8 +8210,30 @@
 "published": "13/11/2026",
 "date": "23/11/2026",
 "yt": "_pfhVVZ7AJ0",
-"id": "y381",
+"id": "y392",
 "img": "e9b90c5135a1983e.jpg"
+},
+{
+"type": "YouTube",
+"title": "سلة المشتريات بلعت خلودة وكموتة😱لوين أخدتهون؟ وشو صار معهم😨",
+"url": "https://www.youtube.com/watch?v=xu1urLgokHU",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "Rano's Home رانو هوم",
+"query": "مشتريات",
+"views": 1554690.0,
+"likes": 7328.0,
+"comments": 287.0,
+"published": "25/11/2026",
+"date": "30/11/2026",
+"yt": "xu1urLgokHU",
+"id": "y393",
+"img": "cc93c497295704fa.jpg"
 },
 {
 "type": "YouTube",
@@ -7988,7 +8254,7 @@
 "published": "10/10/2026",
 "date": "19/10/2026",
 "yt": "PUmEjn1-L5s",
-"id": "y382",
+"id": "y394",
 "img": "9c43e5db0b82cf7e.jpg"
 },
 {
@@ -8010,7 +8276,7 @@
 "published": "01/11/2026",
 "date": "09/11/2026",
 "yt": "27Ix4STzv3M",
-"id": "y383",
+"id": "y395",
 "img": "135a69a7880303ea.jpg"
 },
 {
@@ -8032,7 +8298,7 @@
 "published": "17/10/2026",
 "date": "26/10/2026",
 "yt": "5vmUnoFwYC8",
-"id": "y384",
+"id": "y396",
 "img": "f03875d3843dc1ba.jpg"
 },
 {
@@ -8050,7 +8316,7 @@
 "published": "26/09/2026",
 "date": "05/10/2026",
 "yt": "o3mTL46qA_k",
-"id": "y385",
+"id": "y397",
 "img": "1ed09503eb23c38b.jpg"
 },
 {
@@ -8072,7 +8338,7 @@
 "published": "25/09/2026",
 "date": "05/10/2026",
 "yt": "GTB5bPkUsrc",
-"id": "y386",
+"id": "y398",
 "img": "54e71749ac6247a3.jpg"
 },
 {
@@ -8092,7 +8358,7 @@
 "published": "16/10/2026",
 "date": "19/10/2026",
 "yt": "qIo0L_6jHK0",
-"id": "y387",
+"id": "y399",
 "img": "a9c8e414c32146ad.jpg"
 },
 {
@@ -8111,7 +8377,7 @@
 "published": "01/11/2026",
 "date": "09/11/2026",
 "yt": "wE5PC74VKoA",
-"id": "y388",
+"id": "y400",
 "img": "7782d50c2e74e132.jpg"
 },
 {
@@ -8130,7 +8396,7 @@
 "published": "30/10/2026",
 "date": "09/11/2026",
 "yt": "0b4dIwnpVls",
-"id": "y389",
+"id": "y401",
 "img": "e3ef1364fd8ad5e8.jpg"
 },
 {
@@ -8152,7 +8418,7 @@
 "published": "22/09/2026",
 "date": "03/10/2026",
 "yt": "9rDJKw2waeM",
-"id": "y390",
+"id": "y402",
 "img": "f715269de54a59a0.jpg"
 },
 {
@@ -8174,8 +8440,30 @@
 "published": "03/11/2026",
 "date": "16/11/2026",
 "yt": "LJgYenhqGxk",
-"id": "y391",
+"id": "y403",
 "img": "60ba488ec3c52a91.jpg"
+},
+{
+"type": "YouTube",
+"title": "Jelly Fish Toy | Mast dance krta h 😂 #product #online #meesho #amazonfinds",
+"url": "https://www.youtube.com/watch?v=oKeYYXuBYv0",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "The Aarush finds",
+"query": "amazon finds",
+"views": 1333945.0,
+"likes": 10376.0,
+"comments": 37.0,
+"published": "25/11/2026",
+"date": "30/11/2026",
+"yt": "oKeYYXuBYv0",
+"id": "y404",
+"img": "399e0e3869b5f618.jpg"
 },
 {
 "type": "YouTube",
@@ -8193,13 +8481,13 @@
 "published": "10/11/2026",
 "date": "16/11/2026",
 "yt": "i4JGvuzaOJg",
-"id": "y392",
+"id": "y405",
 "img": "e15db1d6a02d54a2.jpg"
 },
 {
 "type": "YouTube",
-"title": "Top 50 Amazon Black Friday 2026 Deals (Updated Hourly!! 🔥)",
-"url": "https://www.youtube.com/watch?v=z-4jDCUL7EI",
+"title": "papa yuka-chan beli iphone baru #yukachan #minivlog #iphone #vlog #shopping #phone",
+"url": "https://www.youtube.com/watch?v=f-lZUH30u68",
 "countries": [
 "UAE",
 "Saudi Arabia",
@@ -8207,16 +8495,16 @@
 "Oman",
 "Kuwait"
 ],
-"source": "The Deal Guy",
-"query": "amazon finds",
-"views": 1329226.0,
-"likes": 33136.0,
-"comments": 510.0,
-"published": "19/11/2026",
-"date": "23/11/2026",
-"yt": "z-4jDCUL7EI",
-"id": "y393",
-"img": "eca53efe26c05a3b.jpg"
+"source": "Merossa Novega",
+"query": "unboxing gadgets",
+"views": 1320537.0,
+"likes": 25616.0,
+"comments": 393.0,
+"published": "16/11/2026",
+"date": "30/11/2026",
+"yt": "f-lZUH30u68",
+"id": "y406",
+"img": "4d8d55b0fd6c9454.jpg"
 },
 {
 "type": "YouTube",
@@ -8237,7 +8525,7 @@
 "published": "07/11/2026",
 "date": "16/11/2026",
 "yt": "kkgDRkyxjr8",
-"id": "y394",
+"id": "y407",
 "img": "918349cc5cef68bf.jpg"
 },
 {
@@ -8259,268 +8547,8 @@
 "published": "18/10/2026",
 "date": "26/10/2026",
 "yt": "Xnkt3bnQ0ic",
-"id": "y395",
+"id": "y408",
 "img": "ea64d42d962fff25.jpg"
-},
-{
-"type": "YouTube",
-"title": "Want brighter-looking blonde or highlighted hair without sacrificing softness? #amazonfinds",
-"url": "https://www.youtube.com/watch?v=RMZInc7jUOQ",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "amazonfindslap",
-"query": "amazon finds",
-"views": 1243201.0,
-"likes": 5525.0,
-"comments": 14.0,
-"published": "24/09/2026",
-"date": "03/10/2026",
-"yt": "RMZInc7jUOQ",
-"id": "y396",
-"img": "20d0123a2aa08541.jpg"
-},
-{
-"type": "YouTube",
-"title": "Amazon Products You Should Never See 😳",
-"url": "https://www.youtube.com/watch?v=K6h8xEg9bEU",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "RumiRumiR",
-"query": "amazon finds",
-"views": 1235106.0,
-"likes": 6345.0,
-"comments": 4.0,
-"published": "03/10/2026",
-"date": "05/10/2026",
-"yt": "K6h8xEg9bEU",
-"id": "y397",
-"img": "35fb4f26c9fa5648.jpg"
-},
-{
-"type": "YouTube",
-"title": "Meesho Finds Under 500 ♥️ || Vlogsofsona|| #keeporreturn #meeshohaul",
-"url": "https://www.youtube.com/watch?v=gW2UHEIHfhA",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "Vlogsofsona",
-"query": "مشتريات",
-"views": 1217751.0,
-"likes": 38917.0,
-"comments": 75.0,
-"published": "25/10/2026",
-"date": "02/11/2026",
-"yt": "gW2UHEIHfhA",
-"id": "y398",
-"img": "8930e4a2f81c9429.jpg"
-},
-{
-"type": "YouTube",
-"title": "Ranking The Best Shein Squishy Haul 🤤 1",
-"url": "https://www.youtube.com/watch?v=nZn4M0KSAkc",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "SlayRank 💅",
-"query": "مشتريات",
-"views": 1207955.0,
-"likes": 18547.0,
-"comments": 534.0,
-"published": "04/10/2026",
-"date": "12/10/2026",
-"yt": "nZn4M0KSAkc",
-"id": "y399",
-"img": "18038a28effcba68.jpg"
-},
-{
-"type": "YouTube",
-"title": "rekha ji is on budget🤭 #amazonfinds #affordablefashion #fashiontrends #sareestylingtips",
-"url": "https://www.youtube.com/watch?v=sNJlyaPn_j0",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "Shreya Siddharth Arora",
-"query": "amazon finds",
-"views": 1085718.0,
-"likes": 22985.0,
-"comments": 170.0,
-"published": "01/10/2026",
-"date": "05/10/2026",
-"yt": "sNJlyaPn_j0",
-"id": "y400",
-"img": "763f0afecd4c2803.jpg"
-},
-{
-"type": "YouTube",
-"title": "KOREA ASMR SQUISHY HAUL",
-"url": "https://www.youtube.com/watch?v=w62zC4hGVT8",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "saranghoe",
-"query": "مشتريات",
-"views": 1084931.0,
-"likes": 39993.0,
-"comments": 286.0,
-"published": "08/10/2026",
-"date": "19/10/2026",
-"yt": "w62zC4hGVT8",
-"id": "y401",
-"img": "0e3ca29e25f0d3d3.jpg"
-},
-{
-"type": "YouTube",
-"title": "مشتريات بيبي نانا وشهاب #اكسبلور #نارينبيوتي #تيك_توك #خاله_نانا #ترند #ضحك #نانا",
-"url": "https://www.youtube.com/watch?v=R87y-emjZSA",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "YT, News",
-"query": "مشتريات",
-"views": 1074322.0,
-"likes": 6781.0,
-"comments": 819.0,
-"published": "04/10/2026",
-"date": "12/10/2026",
-"yt": "R87y-emjZSA",
-"id": "y402",
-"img": "fd0130b7e8ba1269.jpg"
-},
-{
-"type": "YouTube",
-"title": "Ranking Shein Squishy Haul #squishy",
-"url": "https://www.youtube.com/watch?v=2Apsmz1DDq8",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "TierPop",
-"query": "مشتريات",
-"views": 1062780.0,
-"likes": 21869.0,
-"comments": 1765.0,
-"published": "16/10/2026",
-"date": "26/10/2026",
-"yt": "2Apsmz1DDq8",
-"id": "y403",
-"img": "07dc11950eb0e216.jpg"
-},
-{
-"type": "YouTube",
-"title": "Squishy Haul",
-"url": "https://www.youtube.com/watch?v=8E7wnk-hH-s",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "Arianne",
-"query": "مشتريات",
-"views": 1060437.0,
-"likes": 39555.0,
-"comments": 1142.0,
-"published": "15/10/2026",
-"date": "26/10/2026",
-"yt": "8E7wnk-hH-s",
-"id": "y404",
-"img": "b3c2faa2cd189ed8.jpg"
-},
-{
-"type": "YouTube",
-"title": "Festive wear kurta plazzo sets😍| Amazon Finds🛍️| Aarti Jalgaonkar #haul #shorts #amazon #ajcontent",
-"url": "https://www.youtube.com/watch?v=qwwgRyRNAFg",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "Haulin’ with Aaru",
-"query": "amazon finds",
-"views": 1041845.0,
-"likes": 11525.0,
-"comments": 65.0,
-"published": "21/09/2026",
-"date": "05/10/2026",
-"yt": "qwwgRyRNAFg",
-"id": "y405",
-"img": "cee3c04cf305de9e.jpg"
-},
-{
-"type": "YouTube",
-"title": "Kurta set💗| Amazon finds #kurti #kurtilover #grwm #foryou #amazon",
-"url": "https://www.youtube.com/watch?v=snBanaxxbiw",
-"countries": [
-"Saudi Arabia",
-"Oman"
-],
-"source": "itssshriya",
-"query": "amazon finds",
-"views": 1040004.0,
-"likes": 0.0,
-"comments": 44.0,
-"published": "28/09/2026",
-"date": "05/10/2026",
-"yt": "snBanaxxbiw",
-"id": "y406",
-"img": "284f409abb255b8f.jpg"
-},
-{
-"type": "YouTube",
-"title": "I Bought My Husbands Instagram Ads",
-"url": "https://www.youtube.com/watch?v=K4BP1cpNMIU",
-"countries": [
-"UAE",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "Mia Maples",
-"query": "منتجات مفيدة",
-"views": 1017377.0,
-"likes": 39518.0,
-"comments": 2474.0,
-"published": "16/10/2026",
-"date": "19/10/2026",
-"yt": "K4BP1cpNMIU",
-"id": "y407",
-"img": "bbbb03b70800c5f6.jpg"
 },
 {
 "type": "Video product",
@@ -8538,8 +8566,8 @@
 "video": "https://www.youtube.com/watch?v=BJkl2SyvQ4A",
 "yt_fallback": "BJkl2SyvQ4A",
 "date": "30/10/2026",
-"id": "v408",
-"img": "7903093846921c34.jpg"
+"id": "v409",
+"img": "aa5886ea49927f45.jpg"
 },
 {
 "type": "Video product",
@@ -8557,7 +8585,7 @@
 "video": "https://www.youtube.com/watch?v=ZY_9Rp1WDr0",
 "yt_fallback": "ZY_9Rp1WDr0",
 "date": "30/10/2026",
-"id": "v409",
+"id": "v410",
 "img": "6184c93352f8c28a.jpg"
 },
 {
@@ -8572,7 +8600,7 @@
 "video": "https://www.youtube.com/watch?v=o3mTL46qA_k",
 "yt_fallback": "o3mTL46qA_k",
 "date": "30/10/2026",
-"id": "v410",
+"id": "v411",
 "img": "1ed09503eb23c38b.jpg"
 },
 {
@@ -8591,7 +8619,7 @@
 "video": "https://www.youtube.com/watch?v=fEqDT3NNIiM",
 "yt_fallback": "fEqDT3NNIiM",
 "date": "30/10/2026",
-"id": "v411",
+"id": "v412",
 "img": "5f36c317d2a699c1.jpg"
 },
 {
@@ -8610,8 +8638,8 @@
 "video": "https://www.youtube.com/watch?v=fEqDT3NNIiM",
 "yt_fallback": "fEqDT3NNIiM",
 "date": "30/10/2026",
-"id": "v412",
-"img": "5f36c317d2a699c1.jpg"
+"id": "v413",
+"img": "625884b722601b73.jpg"
 },
 {
 "type": "Video product",
@@ -8629,7 +8657,7 @@
 "video": "https://www.youtube.com/watch?v=fEqDT3NNIiM",
 "yt_fallback": "fEqDT3NNIiM",
 "date": "30/10/2026",
-"id": "v413",
+"id": "v414",
 "img": "5f36c317d2a699c1.jpg"
 },
 {
@@ -8648,7 +8676,7 @@
 "video": "https://www.youtube.com/watch?v=fEqDT3NNIiM",
 "yt_fallback": "fEqDT3NNIiM",
 "date": "30/10/2026",
-"id": "v414",
+"id": "v415",
 "img": "5f36c317d2a699c1.jpg"
 },
 {
@@ -8667,31 +8695,12 @@
 "video": "https://www.youtube.com/watch?v=fEqDT3NNIiM",
 "yt_fallback": "fEqDT3NNIiM",
 "date": "30/10/2026",
-"id": "v415",
-"img": "5f36c317d2a699c1.jpg"
+"id": "v416",
+"img": "d6d8d380ec8507f1.jpg"
 },
 {
 "type": "Video product",
 "title": "Unique digital power bank",
-"url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
-"countries": [
-"UAE",
-"Saudi Arabia",
-"Qatar",
-"Oman",
-"Kuwait"
-],
-"source": "Nuttyfinds video: Useful Amazon Tech Gadgets That Are Actually FIRE! Part-112 #shorts #t",
-"views": 20328.0,
-"video": "https://www.youtube.com/watch?v=ab08tiqPSQk",
-"yt_fallback": "ab08tiqPSQk",
-"date": "09/11/2026",
-"id": "v416",
-"img": "ed1e70a6ca15e02d.jpg"
-},
-{
-"type": "Video product",
-"title": "Multi-port USB hub",
 "url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
 "countries": [
 "UAE",
@@ -8710,7 +8719,7 @@
 },
 {
 "type": "Video product",
-"title": "Modular phone case",
+"title": "Multi-port USB hub",
 "url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
 "countries": [
 "UAE",
@@ -8729,7 +8738,7 @@
 },
 {
 "type": "Video product",
-"title": "Pomodoro timer cube",
+"title": "Modular phone case",
 "url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
 "countries": [
 "UAE",
@@ -8748,7 +8757,7 @@
 },
 {
 "type": "Video product",
-"title": "Dual alarm clock",
+"title": "Pomodoro timer cube",
 "url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
 "countries": [
 "UAE",
@@ -8767,7 +8776,7 @@
 },
 {
 "type": "Video product",
-"title": "Electric air duster",
+"title": "Dual alarm clock",
 "url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
 "countries": [
 "UAE",
@@ -8786,7 +8795,7 @@
 },
 {
 "type": "Video product",
-"title": "UV toilet sanitizer",
+"title": "Electric air duster",
 "url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
 "countries": [
 "UAE",
@@ -8805,8 +8814,8 @@
 },
 {
 "type": "Video product",
-"title": "Product Features",
-"url": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
+"title": "UV toilet sanitizer",
+"url": "https://www.youtube.com/watch?v=ab08tiqPSQk",
 "countries": [
 "UAE",
 "Saudi Arabia",
@@ -8814,17 +8823,17 @@
 "Oman",
 "Kuwait"
 ],
-"source": "Digital worker official  video: Best Useful Home Products ✨ #viral #amazon #tamil #home #shorts #trend",
-"views": 1330809.0,
-"video": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
-"yt_fallback": "i4JGvuzaOJg",
-"date": "16/11/2026",
+"source": "Nuttyfinds video: Useful Amazon Tech Gadgets That Are Actually FIRE! Part-112 #shorts #t",
+"views": 20328.0,
+"video": "https://www.youtube.com/watch?v=ab08tiqPSQk",
+"yt_fallback": "ab08tiqPSQk",
+"date": "09/11/2026",
 "id": "v423",
-"img": "e15db1d6a02d54a2.jpg"
+"img": "ed1e70a6ca15e02d.jpg"
 },
 {
 "type": "Video product",
-"title": "எப்படி பயன்படுத்துவது?",
+"title": "Product Features",
 "url": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
 "countries": [
 "UAE",
@@ -8843,7 +8852,7 @@
 },
 {
 "type": "Video product",
-"title": "என்னென்ன நன்மைகள்?",
+"title": "எப்படி பயன்படுத்துவது?",
 "url": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
 "countries": [
 "UAE",
@@ -8862,7 +8871,7 @@
 },
 {
 "type": "Video product",
-"title": "விலைக்கு ஏற்ற தரம் இருக்கிறதா?",
+"title": "என்னென்ன நன்மைகள்?",
 "url": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
 "countries": [
 "UAE",
@@ -8881,7 +8890,7 @@
 },
 {
 "type": "Video product",
-"title": "வாங்குவதற்கு முன் தெரிந்துகொள்ள வேண்டிய விஷயங்கள்!",
+"title": "விலைக்கு ஏற்ற தரம் இருக்கிறதா?",
 "url": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
 "countries": [
 "UAE",
@@ -8900,7 +8909,7 @@
 },
 {
 "type": "Video product",
-"title": "இந்த Product வாங்க விரும்புகிறீர்களா?",
+"title": "வாங்குவதற்கு முன் தெரிந்துகொள்ள வேண்டிய விஷயங்கள்!",
 "url": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
 "countries": [
 "UAE",
@@ -8919,8 +8928,8 @@
 },
 {
 "type": "Video product",
-"title": "Wi-Fi extender",
-"url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
+"title": "இந்த Product வாங்க விரும்புகிறீர்களா?",
+"url": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
 "countries": [
 "UAE",
 "Saudi Arabia",
@@ -8928,17 +8937,17 @@
 "Oman",
 "Kuwait"
 ],
-"source": "Nuttyfinds video: Useful Amazon Tech Products You'll Regret Skipping| Part-125 #shorts #",
-"views": 102734.0,
-"video": "https://www.youtube.com/watch?v=13vSrhnQq4c",
-"yt_fallback": "13vSrhnQq4c",
+"source": "Digital worker official  video: Best Useful Home Products ✨ #viral #amazon #tamil #home #shorts #trend",
+"views": 1330809.0,
+"video": "https://www.youtube.com/watch?v=i4JGvuzaOJg",
+"yt_fallback": "i4JGvuzaOJg",
 "date": "16/11/2026",
 "id": "v429",
-"img": "9f356307052261af.jpg"
+"img": "e15db1d6a02d54a2.jpg"
 },
 {
 "type": "Video product",
-"title": "Plug-in power bank",
+"title": "Wi-Fi extender",
 "url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
 "countries": [
 "UAE",
@@ -8957,7 +8966,7 @@
 },
 {
 "type": "Video product",
-"title": "Bluetooth speaker",
+"title": "Plug-in power bank",
 "url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
 "countries": [
 "UAE",
@@ -8976,7 +8985,7 @@
 },
 {
 "type": "Video product",
-"title": "Foldable keyboard",
+"title": "Bluetooth speaker",
 "url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
 "countries": [
 "UAE",
@@ -8995,7 +9004,7 @@
 },
 {
 "type": "Video product",
-"title": "Mini PC",
+"title": "Foldable keyboard",
 "url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
 "countries": [
 "UAE",
@@ -9014,7 +9023,7 @@
 },
 {
 "type": "Video product",
-"title": "Multi-cutting pliers",
+"title": "Mini PC",
 "url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
 "countries": [
 "UAE",
@@ -9033,7 +9042,7 @@
 },
 {
 "type": "Video product",
-"title": "Mini keyboard",
+"title": "Multi-cutting pliers",
 "url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
 "countries": [
 "UAE",
@@ -9052,6 +9061,25 @@
 },
 {
 "type": "Video product",
+"title": "Mini keyboard",
+"url": "https://www.youtube.com/watch?v=13vSrhnQq4c",
+"countries": [
+"UAE",
+"Saudi Arabia",
+"Qatar",
+"Oman",
+"Kuwait"
+],
+"source": "Nuttyfinds video: Useful Amazon Tech Products You'll Regret Skipping| Part-125 #shorts #",
+"views": 102734.0,
+"video": "https://www.youtube.com/watch?v=13vSrhnQq4c",
+"yt_fallback": "13vSrhnQq4c",
+"date": "16/11/2026",
+"id": "v436",
+"img": "9f356307052261af.jpg"
+},
+{
+"type": "Video product",
 "title": "MERCH →",
 "url": "https://www.youtube.com/watch?v=noNLCQC_CS8",
 "countries": [
@@ -9062,7 +9090,7 @@
 "video": "https://www.youtube.com/watch?v=noNLCQC_CS8",
 "yt_fallback": "noNLCQC_CS8",
 "date": "23/11/2026",
-"id": "v436",
+"id": "v437",
 "img": "f2d91966275bcc5f.jpg"
 },
 {
@@ -9077,7 +9105,7 @@
 "video": "https://www.youtube.com/watch?v=HzVWgTURKlE",
 "yt_fallback": "HzVWgTURKlE",
 "date": "23/11/2026",
-"id": "v437",
+"id": "v438",
 "img": "5de1305d78a773e7.jpg"
 },
 {
@@ -9096,7 +9124,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v438",
+"id": "v439",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9115,7 +9143,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v439",
+"id": "v440",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9134,7 +9162,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v440",
+"id": "v441",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9153,7 +9181,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v441",
+"id": "v442",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9172,7 +9200,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v442",
+"id": "v443",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9191,7 +9219,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v443",
+"id": "v444",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9210,7 +9238,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v444",
+"id": "v445",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9229,7 +9257,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v445",
+"id": "v446",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9248,7 +9276,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v446",
+"id": "v447",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9267,7 +9295,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v447",
+"id": "v448",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9286,7 +9314,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v448",
+"id": "v449",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9305,7 +9333,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v449",
+"id": "v450",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9324,7 +9352,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v450",
+"id": "v451",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9343,7 +9371,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v451",
+"id": "v452",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9362,7 +9390,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v452",
+"id": "v453",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9381,7 +9409,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v453",
+"id": "v454",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9400,7 +9428,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v454",
+"id": "v455",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9419,7 +9447,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v455",
+"id": "v456",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9438,7 +9466,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v456",
+"id": "v457",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9457,7 +9485,7 @@
 "video": "https://www.youtube.com/watch?v=nCNTmaYvRc0",
 "yt_fallback": "nCNTmaYvRc0",
 "date": "23/11/2026",
-"id": "v457",
+"id": "v458",
 "img": "2d808c6b99884082.jpg"
 },
 {
@@ -9476,7 +9504,7 @@
 "video": "https://www.youtube.com/watch?v=OpvQYfppQc8",
 "yt_fallback": "OpvQYfppQc8",
 "date": "23/11/2026",
-"id": "v458",
+"id": "v459",
 "img": "ab6e43e566bdb7c2.jpg"
 },
 {
@@ -9495,7 +9523,7 @@
 "video": "https://www.youtube.com/watch?v=OpvQYfppQc8",
 "yt_fallback": "OpvQYfppQc8",
 "date": "23/11/2026",
-"id": "v459",
+"id": "v460",
 "img": "ab6e43e566bdb7c2.jpg"
 },
 {
@@ -9514,7 +9542,7 @@
 "video": "https://www.youtube.com/watch?v=OpvQYfppQc8",
 "yt_fallback": "OpvQYfppQc8",
 "date": "23/11/2026",
-"id": "v460",
+"id": "v461",
 "img": "ab6e43e566bdb7c2.jpg"
 },
 {
@@ -9533,7 +9561,7 @@
 "video": "https://www.youtube.com/watch?v=OpvQYfppQc8",
 "yt_fallback": "OpvQYfppQc8",
 "date": "23/11/2026",
-"id": "v461",
+"id": "v462",
 "img": "ab6e43e566bdb7c2.jpg"
 },
 {
@@ -9552,7 +9580,7 @@
 "video": "https://www.youtube.com/watch?v=OpvQYfppQc8",
 "yt_fallback": "OpvQYfppQc8",
 "date": "23/11/2026",
-"id": "v462",
+"id": "v463",
 "img": "ab6e43e566bdb7c2.jpg"
 },
 {
@@ -9571,7 +9599,7 @@
 "video": "https://www.youtube.com/watch?v=OpvQYfppQc8",
 "yt_fallback": "OpvQYfppQc8",
 "date": "23/11/2026",
-"id": "v463",
+"id": "v464",
 "img": "ab6e43e566bdb7c2.jpg"
 },
 {
@@ -9590,7 +9618,7 @@
 "video": "https://www.youtube.com/watch?v=OpvQYfppQc8",
 "yt_fallback": "OpvQYfppQc8",
 "date": "23/11/2026",
-"id": "v464",
+"id": "v465",
 "img": "ab6e43e566bdb7c2.jpg"
 },
 {
@@ -9606,7 +9634,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v465",
+"id": "v466",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9622,7 +9650,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v466",
+"id": "v467",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9638,7 +9666,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v467",
+"id": "v468",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9654,7 +9682,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v468",
+"id": "v469",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9670,7 +9698,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v469",
+"id": "v470",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9686,7 +9714,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v470",
+"id": "v471",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9702,7 +9730,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v471",
+"id": "v472",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9718,7 +9746,7 @@
 "video": "https://www.youtube.com/watch?v=TanY_mstGtA",
 "yt_fallback": "TanY_mstGtA",
 "date": "23/11/2026",
-"id": "v472",
+"id": "v473",
 "img": "9f91b83b27a5c9a8.jpg"
 },
 {
@@ -9738,9 +9766,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-02",
-"id": "t473",
+"id": "t474",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9759,9 +9787,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t474",
+"id": "t475",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c1e40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9780,9 +9808,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective traffic",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t475",
+"id": "t476",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9801,9 +9829,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t476",
+"id": "t477",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9822,9 +9850,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t477",
+"id": "t478",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9843,9 +9871,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t478",
+"id": "t479",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d1670>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9864,9 +9892,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t479",
+"id": "t480",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9885,9 +9913,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t480",
+"id": "t481",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9906,9 +9934,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t481",
+"id": "t482",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9927,9 +9955,9 @@
 "note": "TikTok Top Ads · Household products · objective traffic",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t482",
+"id": "t483",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8680>"
 },
 {
 "type": "TikTok ad",
@@ -9948,9 +9976,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective video_view",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t483",
+"id": "t484",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -9969,9 +9997,9 @@
 "note": "TikTok Top Ads · Baby, kids & maternity · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t484",
+"id": "t485",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8680>"
 },
 {
 "type": "TikTok ad",
@@ -9990,9 +10018,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t485",
+"id": "t486",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8680>"
 },
 {
 "type": "TikTok ad",
@@ -10011,9 +10039,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t486",
+"id": "t487",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10032,9 +10060,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t487",
+"id": "t488",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d35b0>"
 },
 {
 "type": "TikTok ad",
@@ -10053,9 +10081,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t488",
+"id": "t489",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10074,9 +10102,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective reach",
 "date": "2026-11-09",
 "first_date": "2026-11-02",
-"id": "t489",
+"id": "t490",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d35b0>"
 },
 {
 "type": "TikTok ad",
@@ -10095,9 +10123,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t490",
+"id": "t491",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10116,9 +10144,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-02",
-"id": "t491",
+"id": "t492",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d35b0>"
 },
 {
 "type": "TikTok ad",
@@ -10137,9 +10165,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective reach",
 "date": "2026-11-09",
 "first_date": "2026-11-02",
-"id": "t492",
+"id": "t493",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c2980>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d35b0>"
 },
 {
 "type": "TikTok ad",
@@ -10158,9 +10186,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective lead_generation",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t493",
+"id": "t494",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10179,9 +10207,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective video_view",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t494",
+"id": "t495",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d09f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10200,9 +10228,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective traffic",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t495",
+"id": "t496",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d35b0>"
 },
 {
 "type": "TikTok ad",
@@ -10221,9 +10249,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-02",
-"id": "t496",
+"id": "t497",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c03b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10242,9 +10270,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t497",
+"id": "t498",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d35b0>"
 },
 {
 "type": "TikTok ad",
@@ -10263,9 +10291,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t498",
+"id": "t499",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c03b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10284,9 +10312,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-02",
-"id": "t499",
+"id": "t500",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684e88b0>"
 },
 {
 "type": "TikTok ad",
@@ -10305,9 +10333,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t500",
+"id": "t501",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c03b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10326,9 +10354,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t501",
+"id": "t502",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684e88b0>"
 },
 {
 "type": "TikTok ad",
@@ -10347,9 +10375,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective reach",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t502",
+"id": "t503",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c03b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684e88b0>"
 },
 {
 "type": "TikTok ad",
@@ -10368,9 +10396,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t503",
+"id": "t504",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10389,9 +10417,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t504",
+"id": "t505",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c03b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10410,9 +10438,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective reach",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t505",
+"id": "t506",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1b20>"
 },
 {
 "type": "TikTok ad",
@@ -10431,9 +10459,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t506",
+"id": "t507",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1210>"
 },
 {
 "type": "TikTok ad",
@@ -10452,9 +10480,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective traffic",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t507",
+"id": "t508",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10473,9 +10501,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-02",
-"id": "t508",
+"id": "t509",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1b20>"
 },
 {
 "type": "TikTok ad",
@@ -10494,9 +10522,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t509",
+"id": "t510",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1210>"
 },
 {
 "type": "TikTok ad",
@@ -10515,9 +10543,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t510",
+"id": "t511",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10536,9 +10564,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t511",
+"id": "t512",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1b20>"
 },
 {
 "type": "TikTok ad",
@@ -10557,9 +10585,9 @@
 "note": "TikTok Top Ads · Baby, kids & maternity · objective video_view",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t512",
+"id": "t513",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1210>"
 },
 {
 "type": "TikTok ad",
@@ -10578,9 +10606,9 @@
 "note": "TikTok Top Ads · Household products · objective video_view",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t513",
+"id": "t514",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10599,9 +10627,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective reach",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t514",
+"id": "t515",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c1350>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1210>"
 },
 {
 "type": "TikTok ad",
@@ -10620,9 +10648,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective product_sales",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t515",
+"id": "t516",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1b20>"
 },
 {
 "type": "TikTok ad",
@@ -10641,9 +10669,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t516",
+"id": "t517",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c1350>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10662,9 +10690,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective traffic",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t517",
+"id": "t518",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d3ab0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d1210>"
 },
 {
 "type": "TikTok ad",
@@ -10683,9 +10711,9 @@
 "note": "TikTok Top Ads · Household products · objective reach",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t518",
+"id": "t519",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c1350>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -10704,9 +10732,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective traffic",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t519",
+"id": "t520",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10725,9 +10753,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t520",
+"id": "t521",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d3ab0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aabec0>"
 },
 {
 "type": "TikTok ad",
@@ -10746,9 +10774,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t521",
+"id": "t522",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c1350>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -10767,9 +10795,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t522",
+"id": "t523",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c1350>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -10788,9 +10816,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-02",
-"id": "t523",
+"id": "t524",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10809,9 +10837,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t524",
+"id": "t525",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d3ab0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aabec0>"
 },
 {
 "type": "TikTok ad",
@@ -10830,9 +10858,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-02",
-"id": "t525",
+"id": "t526",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c1350>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -10851,9 +10879,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t526",
+"id": "t527",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10872,9 +10900,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-02",
-"id": "t527",
+"id": "t528",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d3ab0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -10893,9 +10921,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t528",
+"id": "t529",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10914,9 +10942,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t529",
+"id": "t530",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aabec0>"
 },
 {
 "type": "TikTok ad",
@@ -10935,9 +10963,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t530",
+"id": "t531",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06c22a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -10956,9 +10984,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-02",
-"id": "t531",
+"id": "t532",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aabec0>"
 },
 {
 "type": "TikTok ad",
@@ -10977,9 +11005,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t532",
+"id": "t533",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -10998,9 +11026,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t533",
+"id": "t534",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11019,9 +11047,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t534",
+"id": "t535",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aabec0>"
 },
 {
 "type": "TikTok ad",
@@ -11040,9 +11068,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective product_sales",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t535",
+"id": "t536",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11061,9 +11089,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-02",
 "first_date": "2026-11-02",
-"id": "t536",
+"id": "t537",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11082,9 +11110,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective lead_generation",
 "date": "2026-11-16",
 "first_date": "2026-11-09",
-"id": "t537",
+"id": "t538",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11103,9 +11131,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective lead_generation",
 "date": "2026-11-16",
 "first_date": "2026-11-09",
-"id": "t538",
+"id": "t539",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aabec0>"
 },
 {
 "type": "TikTok ad",
@@ -11124,9 +11152,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective video_view",
 "date": "2026-11-16",
 "first_date": "2026-11-09",
-"id": "t539",
+"id": "t540",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11145,9 +11173,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t540",
+"id": "t541",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11166,9 +11194,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t541",
+"id": "t542",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aabec0>"
 },
 {
 "type": "TikTok ad",
@@ -11187,9 +11215,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t542",
+"id": "t543",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11208,9 +11236,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t543",
+"id": "t544",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11229,9 +11257,9 @@
 "note": "TikTok Top Ads · Pets · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t544",
+"id": "t545",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11250,9 +11278,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t545",
+"id": "t546",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d22a0>"
 },
 {
 "type": "TikTok ad",
@@ -11271,9 +11299,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t546",
+"id": "t547",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11292,9 +11320,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective lead_generation",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t547",
+"id": "t548",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11313,9 +11341,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective lead_generation",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t548",
+"id": "t549",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246684d22a0>"
 },
 {
 "type": "TikTok ad",
@@ -11334,9 +11362,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t549",
+"id": "t550",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11355,9 +11383,9 @@
 "note": "TikTok Top Ads · Household products · objective traffic",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t550",
+"id": "t551",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11376,9 +11404,9 @@
 "note": "TikTok Top Ads · Baby, kids & maternity · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t551",
+"id": "t552",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d0220>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11397,9 +11425,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t552",
+"id": "t553",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11418,9 +11446,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t553",
+"id": "t554",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11439,9 +11467,9 @@
 "note": "TikTok Top Ads · Baby, kids & maternity · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t554",
+"id": "t555",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11460,9 +11488,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t555",
+"id": "t556",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11481,9 +11509,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t556",
+"id": "t557",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11502,9 +11530,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t557",
+"id": "t558",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11523,9 +11551,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective traffic",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t558",
+"id": "t559",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11544,9 +11572,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t559",
+"id": "t560",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e85e0>"
 },
 {
 "type": "TikTok ad",
@@ -11565,9 +11593,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t560",
+"id": "t561",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2ed0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11586,9 +11614,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective lead_generation",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t561",
+"id": "t562",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11607,9 +11635,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t562",
+"id": "t563",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -11628,9 +11656,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t563",
+"id": "t564",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c064c270>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11649,9 +11677,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t564",
+"id": "t565",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11670,9 +11698,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-09",
 "first_date": "2026-11-09",
-"id": "t565",
+"id": "t566",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -11691,9 +11719,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t566",
+"id": "t567",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c064c270>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11712,8 +11740,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective reach",
 "date": "2026-11-23",
 "first_date": "2026-11-16",
-"id": "t567",
-"img": "23cfecc56999612f.jpg"
+"id": "t568",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11732,9 +11761,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t568",
+"id": "t569",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -11753,9 +11782,9 @@
 "note": "TikTok Top Ads · Household products · objective lead_generation",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t569",
+"id": "t570",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c064c270>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11774,9 +11803,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective product_sales",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t570",
+"id": "t571",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11795,9 +11824,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective video_view",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t571",
+"id": "t572",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -11816,9 +11845,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective traffic",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t572",
+"id": "t573",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c06d2610>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11837,9 +11866,9 @@
 "note": "TikTok Top Ads · Household products · objective reach",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t573",
+"id": "t574",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11858,9 +11887,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t574",
+"id": "t575",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11879,8 +11908,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective video_view",
 "date": "2026-11-23",
 "first_date": "2026-11-16",
-"id": "t575",
-"img": "f7acd973616e652f.jpg"
+"id": "t576",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -11899,9 +11929,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t576",
+"id": "t577",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11920,9 +11950,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t577",
+"id": "t578",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -11941,9 +11971,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t578",
+"id": "t579",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -11962,9 +11992,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t579",
+"id": "t580",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -11983,9 +12013,9 @@
 "note": "TikTok Top Ads · Household products · objective lead_generation",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t580",
+"id": "t581",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c064cf40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12004,9 +12034,9 @@
 "note": "TikTok Top Ads · Baby, kids & maternity · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t581",
+"id": "t582",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12025,9 +12055,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective traffic",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t582",
+"id": "t583",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c064cf40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12046,9 +12076,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective lead_generation",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t583",
+"id": "t584",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12067,9 +12097,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t584",
+"id": "t585",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12088,9 +12118,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t585",
+"id": "t586",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c064cf40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12109,9 +12139,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t586",
+"id": "t587",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c0e0f6f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12130,9 +12160,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective video_view",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t587",
+"id": "t588",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12151,9 +12181,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t588",
+"id": "t589",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c064cf40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12172,9 +12202,9 @@
 "note": "TikTok Top Ads · Household products · objective reach",
 "date": "2026-11-16",
 "first_date": "2026-11-16",
-"id": "t589",
+"id": "t590",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7ad9c1c3a200>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12193,8 +12223,9 @@
 "note": "TikTok Top Ads · Household products · objective reach",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t590",
-"img": "bef2363394b8d8e5.jpg"
+"id": "t591",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12213,8 +12244,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t591",
-"img": "9e52ec84edad73a7.jpg"
+"id": "t592",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12233,8 +12265,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t592",
-"img": "3a6b6a8177260ee3.jpg"
+"id": "t593",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12253,8 +12286,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective lead_generation",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t593",
-"img": "d3d23d44ca64f0b6.jpg"
+"id": "t594",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12273,8 +12307,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t594",
-"img": "0dddaff4ba3adb1f.jpg"
+"id": "t595",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12293,8 +12328,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t595",
-"img": "e44535e5b9a6afcb.jpg"
+"id": "t596",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12313,8 +12349,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t596",
-"img": "db3135828f649629.jpg"
+"id": "t597",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12333,8 +12370,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t597",
-"img": "6abcfd0941ae8576.jpg"
+"id": "t598",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12353,8 +12391,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t598",
-"img": "b96943f799db9b3d.jpg"
+"id": "t599",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12373,8 +12412,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t599",
-"img": "75c6b0ddb10f0227.jpg"
+"id": "t600",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12393,8 +12433,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective lead_generation",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t600",
-"img": "5a951b7ee20b3fa7.jpg"
+"id": "t601",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12413,8 +12454,9 @@
 "note": "TikTok Top Ads · Baby, kids & maternity · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t601",
-"img": "9f222a2a2accf74d.jpg"
+"id": "t602",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12433,8 +12475,9 @@
 "note": "TikTok Top Ads · Household products · objective reach",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t602",
-"img": "aafb83fec83fbe89.jpg"
+"id": "t603",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12453,8 +12496,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t603",
-"img": "1c44af3bcd1d2f75.jpg"
+"id": "t604",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12473,8 +12517,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t604",
-"img": "0f900b2a8ee01f8d.jpg"
+"id": "t605",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12493,8 +12538,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective traffic",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t605",
-"img": "7d8d2264d1835676.jpg"
+"id": "t606",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12513,8 +12559,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t606",
-"img": "464284097ae8f798.jpg"
+"id": "t607",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12533,8 +12580,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t607",
-"img": "c56e3775a84f0757.jpg"
+"id": "t608",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12553,8 +12601,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t608",
-"img": "81a06a6afaddd2fc.jpg"
+"id": "t609",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12573,8 +12622,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t609",
-"img": "5b8540c043d5980f.jpg"
+"id": "t610",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12593,8 +12643,9 @@
 "note": "TikTok Top Ads · Household products · objective lead_generation",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t610",
-"img": "bad6182d73c35b08.jpg"
+"id": "t611",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12613,8 +12664,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t611",
-"img": "217a83334ce9ee73.jpg"
+"id": "t612",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12633,8 +12685,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t612",
-"img": "21cd83087305a487.jpg"
+"id": "t613",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12653,8 +12706,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t613",
-"img": "2615b1ecf2111a98.jpg"
+"id": "t614",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668aab2e0>"
 },
 {
 "type": "TikTok ad",
@@ -12673,8 +12727,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t614",
-"img": "71d29b59d259d517.jpg"
+"id": "t615",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12693,8 +12748,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective lead_generation",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t615",
-"img": "d9a330618350e4e4.jpg"
+"id": "t616",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12713,8 +12769,9 @@
 "note": "TikTok Top Ads · Household products · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t616",
-"img": "fc46be9b9e782873.jpg"
+"id": "t617",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12733,8 +12790,9 @@
 "note": "TikTok Top Ads · Household products · objective lead_generation",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t617",
-"img": "c73589f80dc5f6da.jpg"
+"id": "t618",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8860>"
 },
 {
 "type": "TikTok ad",
@@ -12753,8 +12811,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t618",
-"img": "6f91cae16a1c7fa8.jpg"
+"id": "t619",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12773,8 +12832,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t619",
-"img": "d9f1c026b1b38669.jpg"
+"id": "t620",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8860>"
 },
 {
 "type": "TikTok ad",
@@ -12793,8 +12853,9 @@
 "note": "TikTok Top Ads · Household products · objective traffic",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t620",
-"img": "c3fe87a85cde4a7c.jpg"
+"id": "t621",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12813,8 +12874,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective video_view",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t621",
-"img": "e65e0d45aa681f8f.jpg"
+"id": "t622",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12833,8 +12895,9 @@
 "note": "TikTok Top Ads · Household products · objective reach",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t622",
-"img": "1802e974d9c163bb.jpg"
+"id": "t623",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8860>"
 },
 {
 "type": "TikTok ad",
@@ -12853,8 +12916,9 @@
 "note": "TikTok Top Ads · Household products · objective lead_generation",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t623",
-"img": "2295a128840cb426.jpg"
+"id": "t624",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12873,8 +12937,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective lead_generation",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t624",
-"img": "d39ce8b66e61ce78.jpg"
+"id": "t625",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12893,8 +12958,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t625",
-"img": "88788012e56eada5.jpg"
+"id": "t626",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8860>"
 },
 {
 "type": "TikTok ad",
@@ -12913,8 +12979,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t626",
-"img": "422e99c14350390f.jpg"
+"id": "t627",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12933,8 +13000,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective product_sales",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t627",
-"img": "06ad79b518e148d2.jpg"
+"id": "t628",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -12953,8 +13021,9 @@
 "note": "TikTok Top Ads · Apparel & accessories · objective video_view",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t628",
-"img": "38d2da82dcb02c1f.jpg"
+"id": "t629",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8860>"
 },
 {
 "type": "TikTok ad",
@@ -12973,8 +13042,9 @@
 "note": "TikTok Top Ads · Household products · objective product_sales",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t629",
-"img": "bc28f6fc49f6092e.jpg"
+"id": "t630",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x724668f071f0>"
 },
 {
 "type": "TikTok ad",
@@ -12993,8 +13063,9 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t630",
-"img": "5a35d49fd7e7a27b.jpg"
+"id": "t631",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x72466871a070>"
 },
 {
 "type": "TikTok ad",
@@ -13013,7 +13084,8 @@
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
 "date": "2026-11-23",
 "first_date": "2026-11-23",
-"id": "t631",
-"img": "e2c929600c3a7c53.jpg"
+"id": "t632",
+"img": null,
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7246686e8860>"
 }
 ]
