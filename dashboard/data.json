@@ -2285,7 +2285,10 @@
 "note": "",
 "date": "03/10/2026",
 "id": "a100",
-"img": "ea60f8c0350e5a72.jpg"
+"img": "72bd72e76de15dc5.jpg",
+"img_error": "Amazon captcha",
+"ref": true,
+"ref_url": "https://www.amazon.ae/dp/B0H8YVHFG2"
 },
 {
 "type": "Amazon",
@@ -10712,7 +10715,7 @@
 "first_date": "2026-11-02",
 "id": "t522",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10733,7 +10736,7 @@
 "first_date": "2026-11-02",
 "id": "t523",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10754,7 +10757,7 @@
 "first_date": "2026-11-02",
 "id": "t524",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10775,7 +10778,7 @@
 "first_date": "2026-11-02",
 "id": "t525",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10796,7 +10799,7 @@
 "first_date": "2026-11-02",
 "id": "t526",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10817,7 +10820,7 @@
 "first_date": "2026-11-02",
 "id": "t527",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10838,7 +10841,7 @@
 "first_date": "2026-11-02",
 "id": "t528",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10859,7 +10862,7 @@
 "first_date": "2026-11-02",
 "id": "t529",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10880,7 +10883,7 @@
 "first_date": "2026-11-02",
 "id": "t530",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10901,7 +10904,7 @@
 "first_date": "2026-11-02",
 "id": "t531",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10922,7 +10925,7 @@
 "first_date": "2026-11-02",
 "id": "t532",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10943,7 +10946,7 @@
 "first_date": "2026-11-02",
 "id": "t533",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb8270>"
 },
 {
 "type": "TikTok ad",
@@ -10964,7 +10967,7 @@
 "first_date": "2026-11-02",
 "id": "t534",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -10985,7 +10988,7 @@
 "first_date": "2026-11-02",
 "id": "t535",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11006,7 +11009,7 @@
 "first_date": "2026-11-02",
 "id": "t536",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11027,7 +11030,7 @@
 "first_date": "2026-11-02",
 "id": "t537",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11048,7 +11051,7 @@
 "first_date": "2026-11-02",
 "id": "t538",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11069,7 +11072,7 @@
 "first_date": "2026-11-02",
 "id": "t539",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11090,7 +11093,7 @@
 "first_date": "2026-11-02",
 "id": "t540",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11111,7 +11114,7 @@
 "first_date": "2026-11-02",
 "id": "t541",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11132,7 +11135,7 @@
 "first_date": "2026-11-02",
 "id": "t542",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11153,7 +11156,7 @@
 "first_date": "2026-11-02",
 "id": "t543",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11174,7 +11177,7 @@
 "first_date": "2026-11-02",
 "id": "t544",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11195,7 +11198,7 @@
 "first_date": "2026-11-02",
 "id": "t545",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11216,7 +11219,7 @@
 "first_date": "2026-11-02",
 "id": "t546",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11237,7 +11240,7 @@
 "first_date": "2026-11-02",
 "id": "t547",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11258,7 +11261,7 @@
 "first_date": "2026-11-02",
 "id": "t548",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11279,7 +11282,7 @@
 "first_date": "2026-11-02",
 "id": "t549",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11300,7 +11303,7 @@
 "first_date": "2026-11-02",
 "id": "t550",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11321,7 +11324,7 @@
 "first_date": "2026-11-02",
 "id": "t551",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11342,7 +11345,7 @@
 "first_date": "2026-11-02",
 "id": "t552",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11363,7 +11366,7 @@
 "first_date": "2026-11-02",
 "id": "t553",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11384,7 +11387,7 @@
 "first_date": "2026-11-02",
 "id": "t554",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11405,7 +11408,7 @@
 "first_date": "2026-11-02",
 "id": "t555",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11426,7 +11429,7 @@
 "first_date": "2026-11-02",
 "id": "t556",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11447,7 +11450,7 @@
 "first_date": "2026-11-02",
 "id": "t557",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11468,7 +11471,7 @@
 "first_date": "2026-11-02",
 "id": "t558",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11489,7 +11492,7 @@
 "first_date": "2026-11-02",
 "id": "t559",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11510,7 +11513,7 @@
 "first_date": "2026-11-02",
 "id": "t560",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11531,7 +11534,7 @@
 "first_date": "2026-11-02",
 "id": "t561",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11552,7 +11555,7 @@
 "first_date": "2026-11-02",
 "id": "t562",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11573,7 +11576,7 @@
 "first_date": "2026-11-02",
 "id": "t563",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11594,7 +11597,7 @@
 "first_date": "2026-11-02",
 "id": "t564",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11615,7 +11618,7 @@
 "first_date": "2026-11-02",
 "id": "t565",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11636,7 +11639,7 @@
 "first_date": "2026-11-02",
 "id": "t566",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11657,7 +11660,7 @@
 "first_date": "2026-11-02",
 "id": "t567",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11678,7 +11681,7 @@
 "first_date": "2026-11-02",
 "id": "t568",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11699,7 +11702,7 @@
 "first_date": "2026-11-02",
 "id": "t569",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11720,7 +11723,7 @@
 "first_date": "2026-11-02",
 "id": "t570",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11741,7 +11744,7 @@
 "first_date": "2026-11-02",
 "id": "t571",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11762,7 +11765,7 @@
 "first_date": "2026-11-02",
 "id": "t572",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11783,7 +11786,7 @@
 "first_date": "2026-11-02",
 "id": "t573",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11804,7 +11807,7 @@
 "first_date": "2026-11-02",
 "id": "t574",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11825,7 +11828,7 @@
 "first_date": "2026-11-02",
 "id": "t575",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11846,7 +11849,7 @@
 "first_date": "2026-11-02",
 "id": "t576",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11867,7 +11870,7 @@
 "first_date": "2026-11-02",
 "id": "t577",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11888,7 +11891,7 @@
 "first_date": "2026-11-02",
 "id": "t578",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11909,7 +11912,7 @@
 "first_date": "2026-11-02",
 "id": "t579",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11930,7 +11933,7 @@
 "first_date": "2026-11-02",
 "id": "t580",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11951,7 +11954,7 @@
 "first_date": "2026-11-02",
 "id": "t581",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -11972,7 +11975,7 @@
 "first_date": "2026-11-02",
 "id": "t582",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -11993,7 +11996,7 @@
 "first_date": "2026-11-02",
 "id": "t583",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -12014,7 +12017,7 @@
 "first_date": "2026-11-02",
 "id": "t584",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c34567a0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -12035,7 +12038,7 @@
 "first_date": "2026-11-02",
 "id": "t585",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -12056,7 +12059,7 @@
 "first_date": "2026-11-09",
 "id": "t586",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -12077,7 +12080,7 @@
 "first_date": "2026-11-09",
 "id": "t587",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dee7f0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -12098,7 +12101,7 @@
 "first_date": "2026-11-09",
 "id": "t588",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -12119,7 +12122,7 @@
 "first_date": "2026-11-09",
 "id": "t589",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -12140,7 +12143,7 @@
 "first_date": "2026-11-09",
 "id": "t590",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -12161,7 +12164,7 @@
 "first_date": "2026-11-09",
 "id": "t591",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -12182,28 +12185,27 @@
 "first_date": "2026-11-09",
 "id": "t592",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6cb9940>"
 },
 {
 "type": "TikTok ad",
 "title": "dOG bED",
-"url": "https://ads.tiktok.com/business/creativecenter/topads/7234807547580121089/pc/en?countryCode=QA&from=001110&period=180",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7234807547580121089/pc/en?countryCode=KW&from=001110&period=180",
 "countries": [
-"Qatar"
+"Kuwait"
 ],
 "source": "urbanpets.world",
 "industry": "Pets",
 "likes": 939.0,
-"ctr": 0.23,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okixvC5CsBSlBsYOKRAva2wpZqjI8EABrZi6J~tplv-noop.image?dr=18692&refresh_token=1510a6d4&x-expires=1794266961&x-signature=FdHSMTcGoEfPNIhAli6EwlI%2Bzgo%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my2&VideoID=v24025gl0000d0lgkpnog65q8if7d3o0",
+"ctr": 0.27,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-no1a-p-0037-no/okixvC5CsBSlBsYOKRAva2wpZqjI8EABrZi6J~tplv-noop.image?dr=18692&refresh_token=5f295423&x-expires=1797893394&x-signature=%2F1cK8FaiV2r01qOT1aGC8szHkFw%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v24025gl0000d0lgkpnog65q8if7d3o0",
 "price": null,
 "price_label": "",
 "note": "TikTok Top Ads · Pets · objective conversion",
-"date": "2026-11-09",
+"date": "2026-12-21",
 "first_date": "2026-11-09",
 "id": "t593",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img": "26173be89bdb4447.jpg"
 },
 {
 "type": "TikTok ad",
@@ -12224,7 +12226,7 @@
 "first_date": "2026-11-09",
 "id": "t594",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83920>"
 },
 {
 "type": "TikTok ad",
@@ -12245,7 +12247,7 @@
 "first_date": "2026-11-09",
 "id": "t595",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83920>"
 },
 {
 "type": "TikTok ad",
@@ -12266,7 +12268,7 @@
 "first_date": "2026-11-09",
 "id": "t596",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83920>"
 },
 {
 "type": "TikTok ad",
@@ -12287,7 +12289,7 @@
 "first_date": "2026-11-09",
 "id": "t597",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f7860ae0>"
 },
 {
 "type": "TikTok ad",
@@ -12308,7 +12310,7 @@
 "first_date": "2026-11-09",
 "id": "t598",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f7861440>"
 },
 {
 "type": "TikTok ad",
@@ -12329,7 +12331,7 @@
 "first_date": "2026-11-09",
 "id": "t599",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12350,7 +12352,7 @@
 "first_date": "2026-11-09",
 "id": "t600",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f7861440>"
 },
 {
 "type": "TikTok ad",
@@ -12371,7 +12373,7 @@
 "first_date": "2026-11-09",
 "id": "t601",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8450>"
 },
 {
 "type": "TikTok ad",
@@ -12392,7 +12394,7 @@
 "first_date": "2026-11-09",
 "id": "t602",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12413,7 +12415,7 @@
 "first_date": "2026-11-09",
 "id": "t603",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83600>"
 },
 {
 "type": "TikTok ad",
@@ -12434,7 +12436,7 @@
 "first_date": "2026-11-09",
 "id": "t604",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12455,7 +12457,7 @@
 "first_date": "2026-11-09",
 "id": "t605",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8c70>"
 },
 {
 "type": "TikTok ad",
@@ -12476,7 +12478,7 @@
 "first_date": "2026-11-09",
 "id": "t606",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12497,7 +12499,7 @@
 "first_date": "2026-11-09",
 "id": "t607",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12518,7 +12520,7 @@
 "first_date": "2026-11-09",
 "id": "t608",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -12539,7 +12541,7 @@
 "first_date": "2026-11-09",
 "id": "t609",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12560,7 +12562,7 @@
 "first_date": "2026-11-09",
 "id": "t610",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12581,7 +12583,7 @@
 "first_date": "2026-11-09",
 "id": "t611",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -12602,7 +12604,7 @@
 "first_date": "2026-11-09",
 "id": "t612",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12623,7 +12625,7 @@
 "first_date": "2026-11-09",
 "id": "t613",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3298090>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12644,7 +12646,7 @@
 "first_date": "2026-11-09",
 "id": "t614",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -12665,7 +12667,7 @@
 "first_date": "2026-11-16",
 "id": "t615",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12686,7 +12688,7 @@
 "first_date": "2026-11-16",
 "id": "t616",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12707,7 +12709,7 @@
 "first_date": "2026-11-16",
 "id": "t617",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12728,7 +12730,7 @@
 "first_date": "2026-11-16",
 "id": "t618",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -12749,7 +12751,7 @@
 "first_date": "2026-11-16",
 "id": "t619",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12770,7 +12772,7 @@
 "first_date": "2026-11-16",
 "id": "t620",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12791,7 +12793,7 @@
 "first_date": "2026-11-16",
 "id": "t621",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -12812,7 +12814,7 @@
 "first_date": "2026-11-16",
 "id": "t622",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12833,7 +12835,7 @@
 "first_date": "2026-11-16",
 "id": "t623",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12854,7 +12856,7 @@
 "first_date": "2026-11-16",
 "id": "t624",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -12875,7 +12877,7 @@
 "first_date": "2026-11-16",
 "id": "t625",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12896,7 +12898,7 @@
 "first_date": "2026-11-16",
 "id": "t626",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12917,7 +12919,7 @@
 "first_date": "2026-11-16",
 "id": "t627",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -12938,7 +12940,7 @@
 "first_date": "2026-11-16",
 "id": "t628",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6ec8540>"
 },
 {
 "type": "TikTok ad",
@@ -12959,7 +12961,7 @@
 "first_date": "2026-11-16",
 "id": "t629",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -12980,7 +12982,7 @@
 "first_date": "2026-11-16",
 "id": "t630",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83f60>"
 },
 {
 "type": "TikTok ad",
@@ -13001,7 +13003,7 @@
 "first_date": "2026-11-16",
 "id": "t631",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e580e0>"
 },
 {
 "type": "TikTok ad",
@@ -13022,7 +13024,7 @@
 "first_date": "2026-11-16",
 "id": "t632",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13043,7 +13045,7 @@
 "first_date": "2026-11-16",
 "id": "t633",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13064,7 +13066,7 @@
 "first_date": "2026-11-16",
 "id": "t634",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e580e0>"
 },
 {
 "type": "TikTok ad",
@@ -13085,7 +13087,7 @@
 "first_date": "2026-11-16",
 "id": "t635",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13106,7 +13108,7 @@
 "first_date": "2026-11-16",
 "id": "t636",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13127,7 +13129,7 @@
 "first_date": "2026-11-16",
 "id": "t637",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e580e0>"
 },
 {
 "type": "TikTok ad",
@@ -13148,7 +13150,7 @@
 "first_date": "2026-11-16",
 "id": "t638",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13169,7 +13171,7 @@
 "first_date": "2026-11-23",
 "id": "t639",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13190,7 +13192,7 @@
 "first_date": "2026-11-23",
 "id": "t640",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13211,7 +13213,7 @@
 "first_date": "2026-11-23",
 "id": "t641",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e580e0>"
 },
 {
 "type": "TikTok ad",
@@ -13232,7 +13234,7 @@
 "first_date": "2026-11-23",
 "id": "t642",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13253,7 +13255,7 @@
 "first_date": "2026-11-23",
 "id": "t643",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13274,7 +13276,7 @@
 "first_date": "2026-11-23",
 "id": "t644",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13295,7 +13297,7 @@
 "first_date": "2026-11-23",
 "id": "t645",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13316,7 +13318,7 @@
 "first_date": "2026-11-23",
 "id": "t646",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13337,7 +13339,7 @@
 "first_date": "2026-11-23",
 "id": "t647",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3ded5d0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13358,7 +13360,7 @@
 "first_date": "2026-11-23",
 "id": "t648",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e580e0>"
 },
 {
 "type": "TikTok ad",
@@ -13379,7 +13381,7 @@
 "first_date": "2026-11-23",
 "id": "t649",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13400,7 +13402,7 @@
 "first_date": "2026-11-23",
 "id": "t650",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e580e0>"
 },
 {
 "type": "TikTok ad",
@@ -13421,7 +13423,7 @@
 "first_date": "2026-11-23",
 "id": "t651",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdb330>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13442,7 +13444,7 @@
 "first_date": "2026-11-23",
 "id": "t652",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13463,7 +13465,7 @@
 "first_date": "2026-11-23",
 "id": "t653",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13484,7 +13486,7 @@
 "first_date": "2026-11-23",
 "id": "t654",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13505,7 +13507,7 @@
 "first_date": "2026-11-23",
 "id": "t655",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e580e0>"
 },
 {
 "type": "TikTok ad",
@@ -13526,7 +13528,7 @@
 "first_date": "2026-11-23",
 "id": "t656",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13547,7 +13549,7 @@
 "first_date": "2026-11-23",
 "id": "t657",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13568,7 +13570,7 @@
 "first_date": "2026-11-23",
 "id": "t658",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13589,7 +13591,7 @@
 "first_date": "2026-11-23",
 "id": "t659",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13610,7 +13612,7 @@
 "first_date": "2026-11-23",
 "id": "t660",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13631,7 +13633,7 @@
 "first_date": "2026-11-23",
 "id": "t661",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13652,7 +13654,7 @@
 "first_date": "2026-11-23",
 "id": "t662",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e58310>"
 },
 {
 "type": "TikTok ad",
@@ -13673,7 +13675,7 @@
 "first_date": "2026-11-23",
 "id": "t663",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13694,7 +13696,7 @@
 "first_date": "2026-11-23",
 "id": "t664",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13715,7 +13717,7 @@
 "first_date": "2026-11-23",
 "id": "t665",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd99e0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13736,7 +13738,7 @@
 "first_date": "2026-11-23",
 "id": "t666",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13757,7 +13759,7 @@
 "first_date": "2026-11-23",
 "id": "t667",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -13778,7 +13780,7 @@
 "first_date": "2026-11-23",
 "id": "t668",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13799,7 +13801,7 @@
 "first_date": "2026-11-23",
 "id": "t669",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13820,7 +13822,7 @@
 "first_date": "2026-11-23",
 "id": "t670",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -13841,7 +13843,7 @@
 "first_date": "2026-11-23",
 "id": "t671",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13862,7 +13864,7 @@
 "first_date": "2026-11-23",
 "id": "t672",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13883,7 +13885,7 @@
 "first_date": "2026-11-23",
 "id": "t673",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13904,7 +13906,7 @@
 "first_date": "2026-11-23",
 "id": "t674",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -13925,7 +13927,7 @@
 "first_date": "2026-11-23",
 "id": "t675",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -13946,7 +13948,7 @@
 "first_date": "2026-11-23",
 "id": "t676",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -13967,7 +13969,7 @@
 "first_date": "2026-11-23",
 "id": "t677",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -13988,7 +13990,7 @@
 "first_date": "2026-11-23",
 "id": "t678",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14009,7 +14011,7 @@
 "first_date": "2026-11-23",
 "id": "t679",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3deca90>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14030,7 +14032,7 @@
 "first_date": "2026-11-23",
 "id": "t680",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14051,7 +14053,7 @@
 "first_date": "2026-11-23",
 "id": "t681",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14072,7 +14074,7 @@
 "first_date": "2026-12-01",
 "id": "t682",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14093,7 +14095,7 @@
 "first_date": "2026-12-01",
 "id": "t683",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14114,7 +14116,7 @@
 "first_date": "2026-12-01",
 "id": "t684",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14135,7 +14137,7 @@
 "first_date": "2026-12-01",
 "id": "t685",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14156,7 +14158,7 @@
 "first_date": "2026-12-01",
 "id": "t686",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14177,7 +14179,7 @@
 "first_date": "2026-12-01",
 "id": "t687",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14198,7 +14200,7 @@
 "first_date": "2026-12-01",
 "id": "t688",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14219,7 +14221,7 @@
 "first_date": "2026-12-01",
 "id": "t689",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14240,7 +14242,7 @@
 "first_date": "2026-12-01",
 "id": "t690",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14261,7 +14263,7 @@
 "first_date": "2026-12-01",
 "id": "t691",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14282,7 +14284,7 @@
 "first_date": "2026-12-01",
 "id": "t692",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14303,7 +14305,7 @@
 "first_date": "2026-12-01",
 "id": "t693",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14324,7 +14326,7 @@
 "first_date": "2026-12-01",
 "id": "t694",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14345,7 +14347,7 @@
 "first_date": "2026-12-01",
 "id": "t695",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14366,7 +14368,7 @@
 "first_date": "2026-12-01",
 "id": "t696",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14387,7 +14389,7 @@
 "first_date": "2026-12-01",
 "id": "t697",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14408,7 +14410,7 @@
 "first_date": "2026-12-01",
 "id": "t698",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14429,7 +14431,7 @@
 "first_date": "2026-12-01",
 "id": "t699",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14450,7 +14452,7 @@
 "first_date": "2026-12-01",
 "id": "t700",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14471,7 +14473,7 @@
 "first_date": "2026-12-01",
 "id": "t701",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14492,7 +14494,7 @@
 "first_date": "2026-12-01",
 "id": "t702",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14513,7 +14515,7 @@
 "first_date": "2026-12-01",
 "id": "t703",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14534,7 +14536,7 @@
 "first_date": "2026-12-01",
 "id": "t704",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14555,7 +14557,7 @@
 "first_date": "2026-12-01",
 "id": "t705",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14576,7 +14578,7 @@
 "first_date": "2026-12-01",
 "id": "t706",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14597,7 +14599,7 @@
 "first_date": "2026-12-01",
 "id": "t707",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14618,7 +14620,7 @@
 "first_date": "2026-12-01",
 "id": "t708",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14639,7 +14641,7 @@
 "first_date": "2026-12-08",
 "id": "t709",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14660,7 +14662,7 @@
 "first_date": "2026-12-08",
 "id": "t710",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14681,7 +14683,7 @@
 "first_date": "2026-12-08",
 "id": "t711",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14702,7 +14704,7 @@
 "first_date": "2026-12-08",
 "id": "t712",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14723,7 +14725,7 @@
 "first_date": "2026-12-08",
 "id": "t713",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14744,7 +14746,7 @@
 "first_date": "2026-12-08",
 "id": "t714",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83510>"
 },
 {
 "type": "TikTok ad",
@@ -14765,7 +14767,7 @@
 "first_date": "2026-12-08",
 "id": "t715",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14786,7 +14788,7 @@
 "first_date": "2026-12-08",
 "id": "t716",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14807,7 +14809,7 @@
 "first_date": "2026-12-08",
 "id": "t717",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14819,16 +14821,15 @@
 "source": "TikTok advertiser",
 "industry": "Household products",
 "likes": 1.0,
-"ctr": 0.91,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/og93CpCGbQZAqoJf1XIBK7DVnkaFEDRvCAfN5f~tplv-noop.image?dr=18692&refresh_token=86b17f62&x-expires=1796697759&x-signature=X4YP5jpzCqA3N5MUOlgTqXQ0pH4%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dbvf6kfog65qm9bnn16g",
+"ctr": 0.9,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/og93CpCGbQZAqoJf1XIBK7DVnkaFEDRvCAfN5f~tplv-noop.image?dr=18692&refresh_token=3a068667&x-expires=1797893301&x-signature=zOLuFe3rngK1YdeGOZoNDO4sL%2Bo%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dbvf6kfog65qm9bnn16g",
 "price": null,
 "price_label": "",
 "note": "TikTok Top Ads · Household products · objective conversion",
-"date": "2026-12-08",
+"date": "2026-12-21",
 "first_date": "2026-12-08",
 "id": "t718",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img": "30dbfa6318404ba7.jpg"
 },
 {
 "type": "TikTok ad",
@@ -14849,7 +14850,7 @@
 "first_date": "2026-12-08",
 "id": "t719",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14870,7 +14871,7 @@
 "first_date": "2026-12-08",
 "id": "t720",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14891,7 +14892,7 @@
 "first_date": "2026-12-08",
 "id": "t721",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14912,7 +14913,7 @@
 "first_date": "2026-12-08",
 "id": "t722",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14933,7 +14934,7 @@
 "first_date": "2026-12-08",
 "id": "t723",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -14954,7 +14955,7 @@
 "first_date": "2026-12-08",
 "id": "t724",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b839c0>"
 },
 {
 "type": "TikTok ad",
@@ -14975,12 +14976,12 @@
 "first_date": "2026-12-08",
 "id": "t725",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
 "title": "\"Always there to always care\" Our Basma family keeps growing all because of YOU! 🙌🤗 #appreciationpost #BASMA #بسمة #invisiblealigners #fyp #foryou",
-"url": "https://ads.tiktok.com/business/creativecenter/topads/7385668730045153296/pc/en?countryCode=KW&from=001110&period=7",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7385668730045153296/pc/en?countryCode=KW&from=001110&period=30",
 "countries": [
 "Kuwait"
 ],
@@ -14988,15 +14989,14 @@
 "industry": "Beauty & personal care",
 "likes": 5.0,
 "ctr": 0.82,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-85c255/o8DCfeCiBH2bUYMjfH6hJsSz9TIgQ1mcn93YDg~tplv-noop.image?dr=18692&refresh_token=c487e987&x-expires=1796697800&x-signature=aNEW4PLsUhOuQpeTe%2BKzAfxKqLI%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v09300g40001cecuvtjc77uc8otp6cb0",
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-maliva-p-85c255/o8DCfeCiBH2bUYMjfH6hJsSz9TIgQ1mcn93YDg~tplv-noop.image?dr=18692&refresh_token=acc30d1b&x-expires=1797893353&x-signature=4Pcw9HbWxg%2FwnzXStZX11COasEc%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v09300g40001cecuvtjc77uc8otp6cb0",
 "price": null,
 "price_label": "",
 "note": "TikTok Top Ads · Beauty & personal care · objective lead_generation",
-"date": "2026-12-08",
+"date": "2026-12-21",
 "first_date": "2026-12-08",
 "id": "t726",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img": "1f8e3911d095a234.jpg"
 },
 {
 "type": "TikTok ad",
@@ -15017,7 +15017,7 @@
 "first_date": "2026-12-08",
 "id": "t727",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -15038,7 +15038,7 @@
 "first_date": "2026-12-08",
 "id": "t728",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -15059,7 +15059,7 @@
 "first_date": "2026-12-08",
 "id": "t729",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -15080,7 +15080,7 @@
 "first_date": "2026-12-08",
 "id": "t730",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dec8b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -15101,7 +15101,7 @@
 "first_date": "2026-12-08",
 "id": "t731",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e3a250>"
 },
 {
 "type": "TikTok ad",
@@ -15122,7 +15122,7 @@
 "first_date": "2026-12-08",
 "id": "t732",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e3a250>"
 },
 {
 "type": "TikTok ad",
@@ -15143,7 +15143,7 @@
 "first_date": "2026-12-08",
 "id": "t733",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dec8b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6b83100>"
 },
 {
 "type": "TikTok ad",
@@ -15164,7 +15164,7 @@
 "first_date": "2026-12-08",
 "id": "t734",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e003b0>"
 },
 {
 "type": "TikTok ad",
@@ -15185,7 +15185,7 @@
 "first_date": "2026-12-08",
 "id": "t735",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e000e0>"
 },
 {
 "type": "TikTok ad",
@@ -15206,12 +15206,12 @@
 "first_date": "2026-12-08",
 "id": "t736",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dec8b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e002c0>"
 },
 {
 "type": "TikTok ad",
 "title": "المنتج الاصلي بسعر لا يفوت اطلبها الحين والدفع عند الاستلام",
-"url": "https://ads.tiktok.com/business/creativecenter/topads/7416147085727203346/pc/en?countryCode=KW&from=001110&period=7",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7416147085727203346/pc/en?countryCode=KW&from=001110&period=30",
 "countries": [
 "Kuwait"
 ],
@@ -15219,15 +15219,14 @@
 "industry": "Beauty & personal care",
 "likes": 0.0,
 "ctr": 0.89,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/ogeAMjIQIDAWR1IefkL4QHQQSoUBgGAmGCSbAg~tplv-noop.image?dr=18692&refresh_token=24aca902&x-expires=1796697807&x-signature=m5dwyLTJmfNjm6In2RaxuLVgIb4%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c033g50000dc89527og65o4rs2g64g",
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/ogeAMjIQIDAWR1IefkL4QHQQSoUBgGAmGCSbAg~tplv-noop.image?dr=18692&refresh_token=933e400c&x-expires=1797893359&x-signature=GQ5OO1zLXLhPrEv2Z2l7ZTaj2Yc%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c033g50000dc89527og65o4rs2g64g",
 "price": null,
 "price_label": "",
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
-"date": "2026-12-08",
+"date": "2026-12-21",
 "first_date": "2026-12-08",
 "id": "t737",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img": "55cd7d62748dfcd0.jpg"
 },
 {
 "type": "TikTok ad",
@@ -15248,7 +15247,7 @@
 "first_date": "2026-12-08",
 "id": "t738",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e000e0>"
 },
 {
 "type": "TikTok ad",
@@ -15269,7 +15268,7 @@
 "first_date": "2026-12-08",
 "id": "t739",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e000e0>"
 },
 {
 "type": "TikTok ad",
@@ -15290,7 +15289,7 @@
 "first_date": "2026-12-08",
 "id": "t740",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dec8b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e003b0>"
 },
 {
 "type": "TikTok ad",
@@ -15311,7 +15310,7 @@
 "first_date": "2026-12-08",
 "id": "t741",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e003b0>"
 },
 {
 "type": "TikTok ad",
@@ -15332,7 +15331,7 @@
 "first_date": "2026-12-08",
 "id": "t742",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e000e0>"
 },
 {
 "type": "TikTok ad",
@@ -15353,7 +15352,7 @@
 "first_date": "2026-12-08",
 "id": "t743",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dec8b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e000e0>"
 },
 {
 "type": "TikTok ad",
@@ -15374,28 +15373,27 @@
 "first_date": "2026-12-15",
 "id": "t744",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e003b0>"
 },
 {
 "type": "TikTok ad",
 "title": "‎💙رويـال نــايــت الحيين بـ199⃁ كود خصم اضافي: ( الزعيم ) #ريف #reef #الهلال #رويال_نايت #عطر_الهلال",
-"url": "https://ads.tiktok.com/business/creativecenter/topads/7716486030236647431/pc/en?countryCode=OM&from=001110&period=7",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7716486030236647431/pc/en?countryCode=OM&from=001110&period=30",
 "countries": [
 "Oman"
 ],
 "source": "TikTok advertiser",
 "industry": "Beauty & personal care",
-"likes": 661.0,
-"ctr": 0.96,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oohfAAHeJQDjeggsxQt4GFACukOGO0QfGrYBR3~tplv-noop.image?dr=18692&refresh_token=1ed805b0&x-expires=1797327106&x-signature=xX5bhCr2PoeIXP3tJuKbVspPvn0%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000dc829rfog65k3v1u3rmg",
+"likes": 676.0,
+"ctr": 0.97,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oohfAAHeJQDjeggsxQt4GFACukOGO0QfGrYBR3~tplv-noop.image?dr=18692&refresh_token=16ce5d6e&x-expires=1797893419&x-signature=9LNyZHIWKzLWULjXO1cuFYjH2rM%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000dc829rfog65k3v1u3rmg",
 "price": null,
 "price_label": "",
 "note": "TikTok Top Ads · Beauty & personal care · objective video_view",
-"date": "2026-12-15",
+"date": "2026-12-21",
 "first_date": "2026-12-15",
 "id": "t745",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dec8b0>"
+"img": "d59b16bcfe3692b9.jpg"
 },
 {
 "type": "TikTok ad",
@@ -15407,16 +15405,15 @@
 "source": "assaf",
 "industry": "Beauty & personal care",
 "likes": 34.0,
-"ctr": 0.61,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/okAiCB4AiEAwarsExavK2aBAFYzIQwFGbVEs2~tplv-noop.image?dr=18692&refresh_token=019670d8&x-expires=1797327011&x-signature=CnH4evAZ1Nou0DXjWXD3pLy3cSA%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dc21lhnog65gdgeobmlg",
+"ctr": 0.62,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/okAiCB4AiEAwarsExavK2aBAFYzIQwFGbVEs2~tplv-noop.image?dr=18692&refresh_token=78d6b48e&x-expires=1797893314&x-signature=BPZxvEvIld4njy73GbhixijpGGw%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dc21lhnog65gdgeobmlg",
 "price": 199.0,
 "price_label": "AED 199",
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
-"date": "2026-12-15",
+"date": "2026-12-21",
 "first_date": "2026-12-15",
 "id": "t746",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img": "a8411d230c3bb6cc.jpg"
 },
 {
 "type": "TikTok ad",
@@ -15437,7 +15434,7 @@
 "first_date": "2026-12-15",
 "id": "t747",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15458,7 +15455,7 @@
 "first_date": "2026-12-15",
 "id": "t748",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15479,7 +15476,7 @@
 "first_date": "2026-12-15",
 "id": "t749",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3dec8b0>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15500,7 +15497,7 @@
 "first_date": "2026-12-15",
 "id": "t750",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e013f0>"
 },
 {
 "type": "TikTok ad",
@@ -15521,7 +15518,7 @@
 "first_date": "2026-12-15",
 "id": "t751",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15542,7 +15539,7 @@
 "first_date": "2026-12-15",
 "id": "t752",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e013f0>"
 },
 {
 "type": "TikTok ad",
@@ -15563,7 +15560,7 @@
 "first_date": "2026-12-15",
 "id": "t753",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15574,17 +15571,16 @@
 ],
 "source": "TikTok advertiser",
 "industry": "Beauty & personal care",
-"likes": 5.0,
-"ctr": 0.99,
-"cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocmQbnKWDGKPN4IfZWLMALQIjAeGMGzeIKCT1l~tplv-noop.image?dr=18692&refresh_token=bb6910d7&x-expires=1797327026&x-signature=JPw9rt1Lx5Rn17B0SY3o62D4AY4%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c044g50000d6fiiufog65v9ioq855g",
+"likes": 11.0,
+"ctr": 0.98,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocmQbnKWDGKPN4IfZWLMALQIjAeGMGzeIKCT1l~tplv-noop.image?dr=18692&refresh_token=47594abd&x-expires=1797893329&x-signature=PO0OibT9%2FJXCirQrbKVAMvafbkk%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c044g50000d6fiiufog65v9ioq855g",
 "price": null,
 "price_label": "",
 "note": "TikTok Top Ads · Beauty & personal care · objective reach",
-"date": "2026-12-15",
+"date": "2026-12-21",
 "first_date": "2026-12-15",
 "id": "t754",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img": "c5b95be424a3449d.jpg"
 },
 {
 "type": "TikTok ad",
@@ -15605,7 +15601,7 @@
 "first_date": "2026-12-15",
 "id": "t755",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15626,7 +15622,7 @@
 "first_date": "2026-12-15",
 "id": "t756",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e008b0>"
 },
 {
 "type": "TikTok ad",
@@ -15647,7 +15643,7 @@
 "first_date": "2026-12-15",
 "id": "t757",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15660,15 +15656,14 @@
 "industry": "Household products",
 "likes": 88.0,
 "ctr": 0.5,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/oUzAwIY1O8BkcPYVHJBiAEadJsH2pAYiD8iwP~tplv-noop.image?dr=18692&refresh_token=f3fc3d14&x-expires=1797327038&x-signature=F1WLSCYeajftm8m5nVgt6I301vw%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dc3i8e7og65lcf33dseg",
+"cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/oUzAwIY1O8BkcPYVHJBiAEadJsH2pAYiD8iwP~tplv-noop.image?dr=18692&refresh_token=4a0172d8&x-expires=1797893341&x-signature=15ZW9oW2Qa2vgw9rUadc9E%2FgUGA%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dc3i8e7og65lcf33dseg",
 "price": 680.4,
 "price_label": "SAR 695",
 "note": "TikTok Top Ads · Household products · objective lead_generation",
-"date": "2026-12-15",
+"date": "2026-12-21",
 "first_date": "2026-12-15",
 "id": "t758",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img": "023ce7e71164f20e.jpg"
 },
 {
 "type": "TikTok ad",
@@ -15689,7 +15684,7 @@
 "first_date": "2026-12-15",
 "id": "t759",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15710,7 +15705,7 @@
 "first_date": "2026-12-15",
 "id": "t760",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15731,7 +15726,7 @@
 "first_date": "2026-12-15",
 "id": "t761",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e02390>"
 },
 {
 "type": "TikTok ad",
@@ -15752,7 +15747,7 @@
 "first_date": "2026-12-15",
 "id": "t762",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e03010>"
 },
 {
 "type": "TikTok ad",
@@ -15773,7 +15768,7 @@
 "first_date": "2026-12-15",
 "id": "t763",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e02390>"
 },
 {
 "type": "TikTok ad",
@@ -15794,7 +15789,7 @@
 "first_date": "2026-12-15",
 "id": "t764",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15815,7 +15810,7 @@
 "first_date": "2026-12-15",
 "id": "t765",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e03010>"
 },
 {
 "type": "TikTok ad",
@@ -15836,7 +15831,7 @@
 "first_date": "2026-12-15",
 "id": "t766",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e02390>"
 },
 {
 "type": "TikTok ad",
@@ -15857,7 +15852,7 @@
 "first_date": "2026-12-15",
 "id": "t767",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6e001d0>"
 },
 {
 "type": "TikTok ad",
@@ -15878,28 +15873,27 @@
 "first_date": "2026-12-15",
 "id": "t768",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6d64130>"
 },
 {
 "type": "TikTok ad",
 "title": "BLOWN AWAY. #elroel @ELROEL #elroelfoundationstick #colorchangingfoundation #koreanmakeup #koreanskincare",
-"url": "https://ads.tiktok.com/business/creativecenter/topads/7535747011997368321/pc/en?countryCode=OM&from=001110&period=180",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7535747011997368321/pc/en?countryCode=KW&from=001110&period=180",
 "countries": [
-"Oman"
+"Kuwait"
 ],
 "source": "𝐆𝐨𝐫𝐠𝐞𝐨𝐮𝐬",
 "industry": "Beauty & personal care",
 "likes": 29336.0,
 "ctr": 0.1,
-"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEZIeERdGM7Wokfs1eWSAfQQWA57BvF8JoGl7d~tplv-noop.image?dr=18692&refresh_token=0543b61b&x-expires=1797327192&x-signature=kzZUW7DxQxo0UjkEqvEuDcQml%2B4%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v29025g50000d5b7fonog65n5itkfkfg",
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEZIeERdGM7Wokfs1eWSAfQQWA57BvF8JoGl7d~tplv-noop.image?dr=18692&refresh_token=84b02e65&x-expires=1797893436&x-signature=K7EgxBvOMkkNSGAF4tOOSpk6sR8%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v29025g50000d5b7fonog65n5itkfkfg",
 "price": null,
 "price_label": "",
 "note": "TikTok Top Ads · Beauty & personal care · objective conversion",
-"date": "2026-12-15",
+"date": "2026-12-21",
 "first_date": "2026-12-15",
 "id": "t769",
-"img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img": "4b27d0a1a64bfe1d.jpg"
 },
 {
 "type": "TikTok ad",
@@ -15920,7 +15914,7 @@
 "first_date": "2026-12-15",
 "id": "t770",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdbb50>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6d64130>"
 },
 {
 "type": "TikTok ad",
@@ -15941,7 +15935,7 @@
 "first_date": "2026-12-15",
 "id": "t771",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bd8a40>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6d64130>"
 },
 {
 "type": "TikTok ad",
@@ -15962,6 +15956,326 @@
 "first_date": "2026-12-15",
 "id": "t772",
 "img": null,
-"img_error": "cannot identify image file <_io.BytesIO object at 0x7f61c3bdac00>"
+"img_error": "cannot identify image file <_io.BytesIO object at 0x7f82f6d644f0>"
+},
+{
+"type": "TikTok ad",
+"title": "الزيت الأفغاني الأصلي للشعر واللحية",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7360330501356978192/pc/en?countryCode=AE&from=001110&period=7",
+"countries": [
+"UAE"
+],
+"source": "TikTok advertiser",
+"industry": "Beauty & personal care",
+"likes": 1.0,
+"ctr": 0.98,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/o4HinJAReAEOWt4QAGbWAbCpdIDoLG8BeO1IEf~tplv-noop.image?dr=18692&refresh_token=2f8035b8&x-expires=1797893290&x-signature=mQXjI8ai81QkVHeiABdT%2FEhJlyo%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dch7bcvog65vv00s29kg",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Beauty & personal care · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t773",
+"img": "b75446c338c0f90f.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "Buy Now",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7507680619574853648/pc/en?countryCode=AE&from=001110&period=180",
+"countries": [
+"UAE"
+],
+"source": "Assaf Wild Colt",
+"industry": "Beauty & personal care",
+"likes": 489.0,
+"ctr": 0.34,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/owf65nDuRAAiDGGEAIFLynAcUEMwg1AMBBmMiS~tplv-noop.image?dr=18692&refresh_token=44e5c32b&x-expires=1797893313&x-signature=1Y5EDpygkT46J5yV7Iu5C%2FpAQBw%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c033g50000da6ec1vog65i230cak30",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Beauty & personal care · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t774",
+"img": "bc787b7699613cbf.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "عرض #باروكه شعر طبيعى 100٪ 🔥💫 متوفر خصم 50٪ على جميع الاطوال والكثافات والألوان ❤️‍🔥❤️‍🔥❤️‍🔥 شعر برازيلى ينغسل 🤗 يستشور 🤩 ينصبغ 😍💝 العروض سارية حتى نفاذ الكمية ",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7286476368899457026/pc/en?countryCode=AE&from=001110&period=180",
+"countries": [
+"UAE"
+],
+"source": "TikTok advertiser",
+"industry": "Beauty & personal care",
+"likes": 579.0,
+"ctr": 0.23,
+"cover": "https://p19-common-sign.tiktokcdn.com/tos-maliva-p-0068/ooqxDBAeeExZYRAQSkEHlWIcmJyYnbiBJbplNd~tplv-noop.image?dr=18692&refresh_token=015d787d&x-expires=1797893320&x-signature=NeLEeVUUamtUs5bCXZ9oCNIV%2B3M%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v09044g40000ckesb63c77uckhmlt54g",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Beauty & personal care · objective traffic",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t775",
+"img": "206753a0c6bf8e8c.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "#حرير_التوت_النقي_١٠٠٪؜ #حرير_التوت_الطبيعي #حرير_التوت_الطبيعي #foryou",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7719395026468454408/pc/en?countryCode=SA&from=001110&period=7",
+"countries": [
+"Saudi Arabia"
+],
+"source": "TikTok advertiser",
+"industry": "Beauty & personal care",
+"likes": 7.0,
+"ctr": 0.84,
+"cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAiP3XICIAAf3IcgC1RwdhPPqAiyuOkBBhAYy2~tplv-noop.image?dr=18692&refresh_token=63f1075a&x-expires=1797893340&x-signature=TizRac8l6YZLO2v%2BeswPFvjddh0%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000dcg3icfog65m7nesvegg",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Beauty & personal care · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t776",
+"img": "02b2ae82d61af065.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "من @مفارش الحبيب Alhabib Bedding 🤩🫧✨ #مفارش_الحبيب #اكسبلورexplore",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7718804072266760213/pc/en?countryCode=SA&from=001110&period=7",
+"countries": [
+"Saudi Arabia"
+],
+"source": "TikTok advertiser",
+"industry": "Household products",
+"likes": 4.0,
+"ctr": 0.25,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oszMWuBikkIhCIaIFAi1AY8Bwkui3AtQfjhCB6~tplv-noop.image?dr=18692&refresh_token=c0c6f22a&x-expires=1797893329&x-signature=2Z5DLkDVjdx250o%2FL8Jdfdfjobg%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c044g50000dc661bfog65qn9443ji0",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Household products · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t777",
+"img": "be9ed52ea4a22205.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "العرض الثاني#مسك #عطور #عروض_الشتاء #زايدالرميش #عود_موروكي #اجواء_الشتاء #تبوك_بارك_مول #عطور_شتوية #عطور_رجالية #عطور_نسائية #مسك_الطهارة #اكسبلور #explore",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7718163240215576583/pc/en?countryCode=SA&from=001110&period=7",
+"countries": [
+"Saudi Arabia"
+],
+"source": "kavala",
+"industry": "Beauty & personal care",
+"likes": 22.0,
+"ctr": 0.71,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocduAOGByIWcL0e7A4eCrsJn3xfcJkEDAIDIUE~tplv-noop.image?dr=18692&refresh_token=1bca03eb&x-expires=1797893317&x-signature=fSXhoxu5IeCectqalbYK9HO6KgE%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c025g50000dceiep7og65sdis3uv40",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Beauty & personal care · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t778",
+"img": "0e632088e729e740.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "الحقيبة المثالية لتعليم الأطفال أصوات و أشكال الحروف #fyp #يوم_اللغة_العربية #متجر_قلم #حقيبة_أصوات_وأشكال_الحروف",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7448246955987222529/pc/en?countryCode=SA&from=001110&period=30",
+"countries": [
+"Saudi Arabia"
+],
+"source": "TikTok advertiser",
+"industry": "Baby, kids & maternity",
+"likes": 1.0,
+"ctr": 0.93,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oME0NYREIBAfXQq6CnBgNiZ4QBFkteXDXhv5om~tplv-noop.image?dr=18692&refresh_token=544eea0f&x-expires=1797893338&x-signature=KZO9qn37Em4ExK54acDII%2BwBkgQ%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v10044g50000cteniefog65j69kromog",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Baby, kids & maternity · objective traffic",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t779",
+"img": "16aca4b3a6de88a4.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "لطلب رابط الموقع بالبايو عسولاتي 💓💕 #لوما #اكسبلور #نظارات_شمسية #اكسبلورexplore",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7709898021802328071/pc/en?countryCode=SA&from=001110&period=30",
+"countries": [
+"Saudi Arabia"
+],
+"source": "TikTok advertiser",
+"industry": "Apparel & accessories",
+"likes": 2.0,
+"ctr": 0.71,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogizbxlqfAPXBPVAiy4M3RmBcB5fIMtrExUgEB~tplv-noop.image?dr=18692&refresh_token=b353dd50&x-expires=1797893322&x-signature=YkYsGP3nZRSM4%2BgWCYGEFC0nLVg%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c044g50000dbspjavog65iou5lefa0",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Apparel & accessories · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t780",
+"img": "70d57f415ddad038.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "أمانة لا تضيعون هدى الحل السحري",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7710771391017140276/pc/en?countryCode=SA&from=001110&period=30",
+"countries": [
+"Saudi Arabia"
+],
+"source": "TikTok advertiser",
+"industry": "Household products",
+"likes": 195.0,
+"ctr": 0.15,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/owVwjB8xyvVz59Ia1UTyvAAniiVGpYAAYEIUa~tplv-noop.image?dr=18692&refresh_token=47f94df3&x-expires=1797893330&x-signature=1EXfakkBoUbjPluCJw6Y7MIfQs0%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dcafb3nog65ip9qkcqng",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Household products · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t781",
+"img": "7dd0f8fc23d52038.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "وفّري حتى 50% مع كود دار الاميرات(SD18)",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7716492545052360712/pc/en?countryCode=SA&from=001110&period=30",
+"countries": [
+"Saudi Arabia"
+],
+"source": "كوبون خصم - Coupon5sm",
+"industry": "Beauty & personal care",
+"likes": 0.0,
+"ctr": 0.84,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/ow6PAiLqKJBACityYazwIVwEHi2m0VAzcnYE6~tplv-noop.image?dr=18692&refresh_token=946b54a7&x-expires=1797893328&x-signature=lUbGmfE65L1sDywfvjcNLTuT8jI%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dch9gb7og65qr9uf0lmg",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Beauty & personal care · objective traffic",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t782",
+"img": "3632dba289f0eda6.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "افضل زيت للشعر مصرح وامن ! #اكسبلور #fyp #explore #عناية_بالشعر",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7571865189953486864/pc/en?countryCode=SA&from=001110&period=180",
+"countries": [
+"Saudi Arabia"
+],
+"source": "TikTok advertiser",
+"industry": "Beauty & personal care",
+"likes": 3256.0,
+"ctr": 0.24,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEAiNARU8JAMBIB9Y1PBajWhEiY84iCIrVSb3~tplv-noop.image?dr=18692&refresh_token=b8ab1112&x-expires=1797893342&x-signature=aHYrMH4scaNk99dCstzGgPYH2Vw%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000d4a8qr7og65n4u4brs00",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Beauty & personal care · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t783",
+"img": "5988d440134354f9.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "#CapCut عباية فرح #fyp #عبايات #explore #كلوش #عباية_فخمة #ورد #احمر #عنابي #دعمكم_ورفعولي_فديو",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7524101523364151297/pc/en?countryCode=SA&from=001110&period=180",
+"countries": [
+"Saudi Arabia"
+],
+"source": "TikTok advertiser",
+"industry": "Apparel & accessories",
+"likes": 6679.0,
+"ctr": 0.11,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0YABYIawWEAGIiq38A5gPytyCixxBGPppV1W~tplv-noop.image?dr=18692&refresh_token=cb021be9&x-expires=1797893345&x-signature=NoJuCgEOoVrwtttVoPezXHre2XQ%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000d1l61h7og65lb1g2jnsg",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Apparel & accessories · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t784",
+"img": "39a42a37c11bcff8.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "$9 today + free shipping!",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7380813502275813392/pc/en?countryCode=KW&from=001110&period=180",
+"countries": [
+"Kuwait"
+],
+"source": "shapelxx",
+"industry": "Apparel & accessories",
+"likes": 282956.0,
+"ctr": 0.16,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/ogeh7dVnGgfZ4sFsAjLCoibrdCe4VGDQI4AlG2~tplv-noop.image?dr=18692&refresh_token=ad76a47a&x-expires=1797893391&x-signature=C81ah2Z9B4snoqMA8O9zelmd%2BG4%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dbmer5fog65hcub1hnf0",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Apparel & accessories · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t785",
+"img": "35898386e4858dd8.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "Free worldwide shipping | We accept Cash on Delivery, Mada, and Apple Pay | 14-day return policy",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7470039847639613447/pc/en?countryCode=KW&from=001110&period=180",
+"countries": [
+"Kuwait"
+],
+"source": "買取",
+"industry": "Apparel & accessories",
+"likes": 17216.0,
+"ctr": 0.06,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0051c001-sg/oQzmAfN7BBvqiNEDYyiuVFETeBUI7ERgwHNEyA~tplv-noop.image?dr=18692&refresh_token=9473fe9b&x-expires=1797893415&x-signature=R9cgg1C3KW8Qw9KUTDRb8Gocg3E%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14033g50000dbpbicfog65gtuoh2d20",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Apparel & accessories · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t786",
+"img": "0f604cb56be5dc86.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "🌤 🌤 [HOT] 👉 Mua 1 Tặng 1 👉 Rẻ nhất Duy nhất hôm nay - MUA NGAY >>> NHẬN ƯU ĐÃI",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7541691580865380369/pc/en?countryCode=KW&from=001110&period=180",
+"countries": [
+"Kuwait"
+],
+"source": "đèn năng lượng 3000 watts",
+"industry": "Household products",
+"likes": 258660.0,
+"ctr": 0.24,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4V6IUEDvFfBNyOCnoUSEIQQ1pFCRRAqrUBPfg~tplv-noop.image?dr=18692&refresh_token=8e5760e7&x-expires=1797893411&x-signature=3afMm7%2BdgSpcvrOSQtWEsc4Xt%2FI%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v14044g50000d2kkt57og65p1a6md440",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Household products · objective lead_generation",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t787",
+"img": "bcade46930edd9cc.jpg"
+},
+{
+"type": "TikTok ad",
+"title": "Every bra question I get, answered: seamless, no underwire, instant lift.",
+"url": "https://ads.tiktok.com/business/creativecenter/topads/7591349359170912263/pc/en?countryCode=QA&from=001110&period=180",
+"countries": [
+"Qatar"
+],
+"source": "juliarivera",
+"industry": "Apparel & accessories",
+"likes": 79389.0,
+"ctr": 0.15,
+"cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-51c799-sg/oAgQeogbzEVCRsSrAkBZQGIKf3DJSBBcKDvNJF~tplv-noop.image?dr=18692&refresh_token=50135b5f&x-expires=1797893435&x-signature=lXiPr6Ne%2FAn6AISC%2BF8UKhlDIoE%3D&t=9276707c&ps=14f1eb3e&shp=9e36835a&shcp=317596d8&idc=my&VideoID=v1c033g50000dcigro7og65nkab78590",
+"price": null,
+"price_label": "",
+"note": "TikTok Top Ads · Apparel & accessories · objective conversion",
+"date": "2026-12-21",
+"first_date": "2026-12-21",
+"id": "t788",
+"img": "9df4b189d8230b2d.jpg"
 }
 ]
